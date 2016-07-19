@@ -1,0 +1,1952 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cmd:CMD xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:cmd="http://www.clarin.eu/cmd/1"
+    xmlns:cmdp="http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1271859438204" CMDVersion="1.2"
+    xsi:schemaLocation="http://www.clarin.eu/cmd/1 https://infra.clarin.eu/CMDI/1.x/xsd/cmd-envelop.xsd http://www.clarin.eu/cmd/1/profiles/clarin.eu:cr1:p_1271859438204 https://catalog.clarin.eu/ds/ComponentRegistry/rest/registry/1.x/profiles/clarin.eu:cr1:p_1271859438204/xsd">
+    <cmd:Header>
+        <cmd:MdCreator>imdi2clarin.xsl</cmd:MdCreator>
+        <cmd:MdCreationDate>2011-11-26</cmd:MdCreationDate>
+        <cmd:MdSelfLink> test-hdl:1839/00-0000-0000-0003-4BF4-D</cmd:MdSelfLink>
+        <cmd:MdProfile>clarin.eu:cr1:p_1271859438204</cmd:MdProfile>
+        <cmd:MdCollectionDisplayName>IFA corpus</cmd:MdCollectionDisplayName>
+    </cmd:Header>
+    <cmd:Resources>
+        <cmd:ResourceProxyList>
+            <cmd:ResourceProxy id="d15964e478">
+                <cmd:ResourceType mimetype="audio/x-aiff">Resource</cmd:ResourceType>
+                <cmd:ResourceRef>hdl:1839/00-0000-0000-0004-3A3B-3</cmd:ResourceRef>
+            </cmd:ResourceProxy>
+            <cmd:ResourceProxy id="d15964e547">
+                <cmd:ResourceType mimetype="audio/x-aiff">Resource</cmd:ResourceType>
+                <cmd:ResourceRef>hdl:1839/00-0000-0000-0004-3A3C-E</cmd:ResourceRef>
+            </cmd:ResourceProxy>
+            <cmd:ResourceProxy id="d15964e616">
+                <cmd:ResourceType mimetype="audio/x-aiff">Resource</cmd:ResourceType>
+                <cmd:ResourceRef>hdl:1839/00-0000-0000-0004-3A3D-B</cmd:ResourceRef>
+            </cmd:ResourceProxy>
+            <cmd:ResourceProxy id="d15964e685">
+                <cmd:ResourceType mimetype="audio/x-aiff">Resource</cmd:ResourceType>
+                <cmd:ResourceRef>hdl:1839/00-0000-0000-0004-3A3E-9</cmd:ResourceRef>
+            </cmd:ResourceProxy>
+            <cmd:ResourceProxy id="d15964e754">
+                <cmd:ResourceType mimetype="audio/x-aiff">Resource</cmd:ResourceType>
+                <cmd:ResourceRef>hdl:1839/00-0000-0000-0004-3A3F-C</cmd:ResourceRef>
+            </cmd:ResourceProxy>
+            <cmd:ResourceProxy id="d15964e824">
+                <cmd:ResourceType mimetype="audio/x-aiff">Resource</cmd:ResourceType>
+                <cmd:ResourceRef>hdl:1839/00-0000-0000-0004-3A40-2</cmd:ResourceRef>
+            </cmd:ResourceProxy>
+            <cmd:ResourceProxy id="d15964e893">
+                <cmd:ResourceType mimetype="audio/x-aiff">Resource</cmd:ResourceType>
+                <cmd:ResourceRef>hdl:1839/00-0000-0000-0004-3A41-4</cmd:ResourceRef>
+            </cmd:ResourceProxy>
+            <cmd:ResourceProxy id="d15964e962">
+                <cmd:ResourceType mimetype="audio/x-aiff">Resource</cmd:ResourceType>
+                <cmd:ResourceRef>hdl:1839/00-0000-0000-0004-3A42-7</cmd:ResourceRef>
+            </cmd:ResourceProxy>
+            <cmd:ResourceProxy id="d15964e1031">
+                <cmd:ResourceType mimetype="audio/x-aiff">Resource</cmd:ResourceType>
+                <cmd:ResourceRef>hdl:1839/00-0000-0000-0004-3A43-9</cmd:ResourceRef>
+            </cmd:ResourceProxy>
+            <cmd:ResourceProxy id="d15964e1100">
+                <cmd:ResourceType mimetype="audio/x-aiff">Resource</cmd:ResourceType>
+                <cmd:ResourceRef>hdl:1839/00-0000-0000-0004-3A44-C</cmd:ResourceRef>
+            </cmd:ResourceProxy>
+            <cmd:ResourceProxy id="d15964e1169">
+                <cmd:ResourceType mimetype="audio/x-aiff">Resource</cmd:ResourceType>
+                <cmd:ResourceRef>hdl:1839/00-0000-0000-0004-3A45-9</cmd:ResourceRef>
+            </cmd:ResourceProxy>
+            <cmd:ResourceProxy id="d15964e1239">
+                <cmd:ResourceType mimetype="audio/x-aiff">Resource</cmd:ResourceType>
+                <cmd:ResourceRef>hdl:1839/00-0000-0000-0004-3A46-7</cmd:ResourceRef>
+            </cmd:ResourceProxy>
+            <cmd:ResourceProxy id="d15964e1308">
+                <cmd:ResourceType mimetype="text/plain">Resource</cmd:ResourceType>
+                <cmd:ResourceRef>hdl:1839/00-0000-0000-0005-4AC6-7</cmd:ResourceRef>
+            </cmd:ResourceProxy>
+            <cmd:ResourceProxy id="d15964e1399">
+                <cmd:ResourceType mimetype="text/plain">Resource</cmd:ResourceType>
+                <cmd:ResourceRef>hdl:1839/00-0000-0000-0005-4AC7-A</cmd:ResourceRef>
+            </cmd:ResourceProxy>
+            <cmd:ResourceProxy id="d15964e1490">
+                <cmd:ResourceType mimetype="text/plain">Resource</cmd:ResourceType>
+                <cmd:ResourceRef>hdl:1839/00-0000-0000-0005-4AC8-8</cmd:ResourceRef>
+            </cmd:ResourceProxy>
+            <cmd:ResourceProxy id="d15964e1581">
+                <cmd:ResourceType mimetype="text/plain">Resource</cmd:ResourceType>
+                <cmd:ResourceRef>hdl:1839/00-0000-0000-0005-4AC9-9</cmd:ResourceRef>
+            </cmd:ResourceProxy>
+            <cmd:ResourceProxy id="d15964e1672">
+                <cmd:ResourceType mimetype="text/plain">Resource</cmd:ResourceType>
+                <cmd:ResourceRef>hdl:1839/00-0000-0000-0005-4ACA-4</cmd:ResourceRef>
+            </cmd:ResourceProxy>
+            <cmd:ResourceProxy id="d15964e1764">
+                <cmd:ResourceType mimetype="text/plain">Resource</cmd:ResourceType>
+                <cmd:ResourceRef>hdl:1839/00-0000-0000-0005-4ACB-2</cmd:ResourceRef>
+            </cmd:ResourceProxy>
+            <cmd:ResourceProxy id="d15964e1855">
+                <cmd:ResourceType mimetype="text/plain">Resource</cmd:ResourceType>
+                <cmd:ResourceRef>hdl:1839/00-0000-0000-0005-4ACC-F</cmd:ResourceRef>
+            </cmd:ResourceProxy>
+            <cmd:ResourceProxy id="d15964e1946">
+                <cmd:ResourceType mimetype="text/plain">Resource</cmd:ResourceType>
+                <cmd:ResourceRef>hdl:1839/00-0000-0000-0005-4ACD-6</cmd:ResourceRef>
+            </cmd:ResourceProxy>
+            <cmd:ResourceProxy id="d15964e2037">
+                <cmd:ResourceType mimetype="text/plain">Resource</cmd:ResourceType>
+                <cmd:ResourceRef>hdl:1839/00-0000-0000-0005-4ACE-8</cmd:ResourceRef>
+            </cmd:ResourceProxy>
+            <cmd:ResourceProxy id="d15964e2128">
+                <cmd:ResourceType mimetype="text/plain">Resource</cmd:ResourceType>
+                <cmd:ResourceRef>hdl:1839/00-0000-0000-0005-4ACF-A</cmd:ResourceRef>
+            </cmd:ResourceProxy>
+            <cmd:ResourceProxy id="d15964e2219">
+                <cmd:ResourceType mimetype="text/plain">Resource</cmd:ResourceType>
+                <cmd:ResourceRef>hdl:1839/00-0000-0000-0005-4AD0-3</cmd:ResourceRef>
+            </cmd:ResourceProxy>
+            <cmd:ResourceProxy id="d15964e2311">
+                <cmd:ResourceType mimetype="text/plain">Resource</cmd:ResourceType>
+                <cmd:ResourceRef>hdl:1839/00-0000-0000-0005-4AD1-2</cmd:ResourceRef>
+            </cmd:ResourceProxy>
+            <cmd:ResourceProxy id="d15964e2402">
+                <cmd:ResourceType mimetype="text/plain">Resource</cmd:ResourceType>
+                <cmd:ResourceRef>hdl:1839/00-0000-0000-0005-4AD2-0</cmd:ResourceRef>
+            </cmd:ResourceProxy>
+            <cmd:ResourceProxy id="d15964e2493">
+                <cmd:ResourceType mimetype="text/plain">Resource</cmd:ResourceType>
+                <cmd:ResourceRef>hdl:1839/00-0000-0000-0005-4AD3-A</cmd:ResourceRef>
+            </cmd:ResourceProxy>
+            <cmd:ResourceProxy id="d15964e2584">
+                <cmd:ResourceType mimetype="text/plain">Resource</cmd:ResourceType>
+                <cmd:ResourceRef>hdl:1839/00-0000-0000-0005-4AD4-5</cmd:ResourceRef>
+            </cmd:ResourceProxy>
+            <cmd:ResourceProxy id="d15964e2675">
+                <cmd:ResourceType mimetype="text/plain">Resource</cmd:ResourceType>
+                <cmd:ResourceRef>hdl:1839/00-0000-0000-0005-4AD5-8</cmd:ResourceRef>
+            </cmd:ResourceProxy>
+            <cmd:ResourceProxy id="d15964e2766">
+                <cmd:ResourceType mimetype="text/plain">Resource</cmd:ResourceType>
+                <cmd:ResourceRef>hdl:1839/00-0000-0000-0005-4AD6-8</cmd:ResourceRef>
+            </cmd:ResourceProxy>
+            <cmd:ResourceProxy id="d15964e2858">
+                <cmd:ResourceType mimetype="text/plain">Resource</cmd:ResourceType>
+                <cmd:ResourceRef>hdl:1839/00-0000-0000-0005-4AD7-9</cmd:ResourceRef>
+            </cmd:ResourceProxy>
+            <cmd:ResourceProxy id="d15964e2949">
+                <cmd:ResourceType mimetype="text/plain">Resource</cmd:ResourceType>
+                <cmd:ResourceRef>hdl:1839/00-0000-0000-0005-4AD8-4</cmd:ResourceRef>
+            </cmd:ResourceProxy>
+            <cmd:ResourceProxy id="d15964e3040">
+                <cmd:ResourceType mimetype="text/plain">Resource</cmd:ResourceType>
+                <cmd:ResourceRef>hdl:1839/00-0000-0000-0005-4AD9-2</cmd:ResourceRef>
+            </cmd:ResourceProxy>
+            <cmd:ResourceProxy id="d15964e3131">
+                <cmd:ResourceType mimetype="text/plain">Resource</cmd:ResourceType>
+                <cmd:ResourceRef>hdl:1839/00-0000-0000-0005-4ADA-F</cmd:ResourceRef>
+            </cmd:ResourceProxy>
+            <cmd:ResourceProxy id="d15964e3222">
+                <cmd:ResourceType mimetype="text/plain">Resource</cmd:ResourceType>
+                <cmd:ResourceRef>hdl:1839/00-0000-0000-0005-4ADB-6</cmd:ResourceRef>
+            </cmd:ResourceProxy>
+            <cmd:ResourceProxy id="d15964e3313">
+                <cmd:ResourceType mimetype="text/plain">Resource</cmd:ResourceType>
+                <cmd:ResourceRef>hdl:1839/00-0000-0000-0005-4ADC-5</cmd:ResourceRef>
+            </cmd:ResourceProxy>
+            <cmd:ResourceProxy id="d15964e3405">
+                <cmd:ResourceType mimetype="text/plain">Resource</cmd:ResourceType>
+                <cmd:ResourceRef>hdl:1839/00-0000-0000-0005-4ADD-A</cmd:ResourceRef>
+            </cmd:ResourceProxy>
+        </cmd:ResourceProxyList>
+        <cmd:JournalFileProxyList/>
+        <cmd:ResourceRelationList/>
+    </cmd:Resources>
+    <cmd:Components>
+        <cmdp:Session>
+            <cmdp:Name>F20N1FY</cmdp:Name>
+            <cmdp:Title>F20N1FY</cmdp:Title>
+            <cmdp:Date>2002-11-01</cmdp:Date>
+            <cmdp:descriptions>
+                <cmdp:Description LanguageId="RFC1766:en-US"/>
+            </cmdp:descriptions>
+            <cmdp:MDGroup>
+                <cmdp:Location>
+                    <cmdp:Continent>Europe</cmdp:Continent>
+                    <cmdp:Country>Netherlands</cmdp:Country>
+                    <cmdp:Address>Institute of Phonetic Sciences, University of Amsterdam, Herengracht 338, NL1016CG Amsterdam, The Netherlands</cmdp:Address>
+                </cmdp:Location>
+                <cmdp:Project>
+                    <cmdp:Name>IFAcorpus</cmdp:Name>
+                    <cmdp:Title>IFAcorpus</cmdp:Title>
+                    <cmdp:Id/>
+                    <cmdp:Contact>
+                        <cmdp:Name>Rob van Son</cmdp:Name>
+                        <cmdp:Address>Herengracht 338, NL-1016CG Amsterdam, The Netherlands</cmdp:Address>
+                        <cmdp:Email>Rob.van.Son@hum.uva.nl</cmdp:Email>
+                        <cmdp:Organisation>University of Amsterdam, Institute of Phonetic Sciences</cmdp:Organisation>
+                    </cmdp:Contact>
+                    <cmdp:descriptions>
+                        <cmdp:Description LanguageId="RFC1766:en-US"/>
+                    </cmdp:descriptions>
+                </cmdp:Project>
+                <cmdp:Keys/>
+                <cmdp:Content>
+                    <cmdp:Genre>Unspecified</cmdp:Genre>
+                    <cmdp:SubGenre>Unspecified</cmdp:SubGenre>
+                    <cmdp:Task>Unspecified</cmdp:Task>
+                    <cmdp:Modalities>Speech</cmdp:Modalities>
+                    <cmdp:CommunicationContext>
+                        <cmdp:Interactivity>non-interactive</cmdp:Interactivity>
+                        <cmdp:PlanningType>planned</cmdp:PlanningType>
+                        <cmdp:Involvement>elicited</cmdp:Involvement>
+                        <cmdp:SocialContext>Unspecified</cmdp:SocialContext>
+                        <cmdp:EventStructure>Unspecified</cmdp:EventStructure>
+                        <cmdp:Channel>Unspecified</cmdp:Channel>
+                    </cmdp:CommunicationContext>
+                    <cmdp:Content_Languages>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                        <cmdp:Content_Language>
+                            <cmdp:Id>ISO639-3:nld</cmdp:Id>
+                            <cmdp:Name>Dutch</cmdp:Name>
+                            <cmdp:descriptions>
+                                <cmdp:Description LanguageId=""/>
+                            </cmdp:descriptions>
+                        </cmdp:Content_Language>
+                    </cmdp:Content_Languages>
+                    <cmdp:Keys>
+                        <cmdp:Key Name="IMDI__1_9.Interactional">Unspecified</cmdp:Key>
+                        <cmdp:Key Name="IMDI__1_9.Discursive">Unspecified</cmdp:Key>
+                        <cmdp:Key Name="IMDI__1_9.Interactional">Unspecified</cmdp:Key>
+                    </cmdp:Keys>
+                    <cmdp:descriptions>
+                        <cmdp:Description LanguageId="ISO639:eng">This file was generated from an IMDI 1.9 file and transformed to IMDI 3.0. The substructure of Genre is replaced by two elements named "Genre" and "SubGenre". The original content of Genre substructure was: Interactional = 'Unspecified', Discursive = 'Unspecified', Performance = 'Unspecified'. These values have been added as Keys to the Content information. </cmdp:Description>
+                        <cmdp:Description LanguageId="RFC1766:en-US"/>
+                    </cmdp:descriptions>
+                </cmdp:Content>
+                <cmdp:Actors>
+                    <cmdp:descriptions>
+                        <cmdp:Description LanguageId=""/>
+                    </cmdp:descriptions>
+                    <cmdp:Actor>
+                        <cmdp:Role>consultant</cmdp:Role>
+                        <cmdp:Name>F20N</cmdp:Name>
+                        <cmdp:FullName>F20N</cmdp:FullName>
+                        <cmdp:Code>N</cmdp:Code>
+                        <cmdp:FamilySocialRole>Unspecified</cmdp:FamilySocialRole>
+                        <cmdp:EthnicGroup>Dutch</cmdp:EthnicGroup>
+                        <cmdp:Age>20</cmdp:Age>
+                        <cmdp:BirthDate>Unspecified</cmdp:BirthDate>
+                        <cmdp:Sex>Female</cmdp:Sex>
+                        <cmdp:Education>University</cmdp:Education>
+                        <cmdp:Anonymized>false</cmdp:Anonymized>
+                        <cmdp:Contact>
+                            <cmdp:Name/>
+                            <cmdp:Address/>
+                            <cmdp:Email/>
+                            <cmdp:Organisation/>
+                        </cmdp:Contact>
+                        <cmdp:Keys>
+                            <cmdp:Key Name="IFAcorpus.speaker">F20N</cmdp:Key>
+                            <cmdp:Key Name="IFAcorpus.sex">F</cmdp:Key>
+                            <cmdp:Key Name="IFAcorpus.age">20</cmdp:Key>
+                            <cmdp:Key Name="IFAcorpus.idcode">N</cmdp:Key>
+                            <cmdp:Key Name="IFAcorpus.height">176</cmdp:Key>
+                            <cmdp:Key Name="IFAcorpus.weight">72</cmdp:Key>
+                            <cmdp:Key Name="IFAcorpus.fl">Du </cmdp:Key>
+                            <cmdp:Key Name="IFAcorpus.sl">-  </cmdp:Key>
+                            <cmdp:Key Name="IFAcorpus.pob">Ede</cmdp:Key>
+                            <cmdp:Key Name="IFAcorpus.ps">Ede-Mrgstl</cmdp:Key>
+                            <cmdp:Key Name="IFAcorpus.ss">Tilburg</cmdp:Key>
+                            <cmdp:Key Name="IFAcorpus.ts">UvA</cmdp:Key>
+                            <cmdp:Key Name="IFAcorpus.pe">HBO</cmdp:Key>
+                            <cmdp:Key Name="IFAcorpus.sm">0</cmdp:Key>
+                            <cmdp:Key Name="IFAcorpus.al">4</cmdp:Key>
+                            <cmdp:Key Name="IFAcorpus.md">n</cmdp:Key>
+                            <cmdp:Key Name="IFAcorpus.sh">n</cmdp:Key>
+                            <cmdp:Key Name="IFAcorpus.pr">n</cmdp:Key>
+                            <cmdp:Key Name="IFAcorpus.st">n</cmdp:Key>
+                            <cmdp:Key Name="IFAcorpus.si">n</cmdp:Key>
+                            <cmdp:Key Name="IFAcorpus.ph">y</cmdp:Key>
+                            <cmdp:Key Name="IFAcorpus.tl">n</cmdp:Key>
+                            <cmdp:Key Name="IFAcorpus.speaker">F20N</cmdp:Key>
+                            <cmdp:Key Name="IFAcorpus.recordingnr">1</cmdp:Key>
+                            <cmdp:Key Name="IFAcorpus.date">240300</cmdp:Key>
+                            <cmdp:Key Name="IFAcorpus.code">F20N1</cmdp:Key>
+                            <cmdp:Key Name="IFAcorpus.lcd">5</cmdp:Key>
+                            <cmdp:Key Name="IFAcorpus.lvcr">3</cmdp:Key>
+                            <cmdp:Key Name="IFAcorpus.g">78</cmdp:Key>
+                            <cmdp:Key Name="IFAcorpus.speech">VI/FT</cmdp:Key>
+                            <cmdp:Key Name="IFAcorpus.hmmpos">5</cmdp:Key>
+                            <cmdp:Key Name="IFAcorpus.hmmatt">0</cmdp:Key>
+                            <cmdp:Key Name="IFAcorpus.att">3</cmdp:Key>
+                            <cmdp:Key Name="IFAcorpus.hinst">0</cmdp:Key>
+                            <cmdp:Key Name="IFAcorpus.remarks">G2 after recordings</cmdp:Key>
+                        </cmdp:Keys>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId="RFC1766:en-US">Keys Legend
+Fieldname Type    Description
+Sex      CHAR(1)  Sex (F/M)
+Age      INT2     Age (years)
+IDcode   TEXT     IDcode (XX)
+Height   INT2     Height (cm)
+Weight   INT2     Weight (kg)
+FL       CHAR(3)  First Language
+SL       CHAR(3)  Bilingual, Second Language
+PoB      TEXT     Place of Birth
+PS       TEXT     Primary school
+SS       TEXT     Secundary school
+TS       TEXT     Tertiary school
+PE       TEXT     Parental education
+Sm       INT2     smoking, cigarets/day [0 &lt;1 1-4 &gt;4] =&gt; less than 0, 1, 5, 999
+Al       INT2     alcohol, glasses/week [0 &lt;4 4-8 &gt;8] =&gt; less than 0, 4, 9, 999
+Md       CHAR(1)  medication, y/n
+SH       CHAR(1)  Speaking or Hearing problems
+Pr       CHAR(1)  presentation
+ST       CHAR(1)  Speech Training
+Si       CHAR(1)  singing lessons
+Ph       CHAR(1)  phonetics/logopedics
+Tl       CHAR(1)  telephone work
+Date     CHAR(6)  Date of recording 
+Code     TEXT     Recording ID 
+Lcd      INT2     Recording level CD-R 
+Lvcr     INT2     Recording level VCR 
+G        INT2     Gauge noise/tone level settings (dB) 
+Speech   TEXT     Speech types/styles 
+HMMpos   FLOAT4   Position Head Mounted Microphone (cm) 
+HMMatt   INT2     Specific attenuation Head Mounted Microphone (dB) 
+Att      INT2     Attenuation both microphones (dB) 
+Hinst    INT2     Instabillity of Head Mounted Microphone position (0: stable, 9: unstable) 
+Remarks  TEXT     Remarks on recordings
+                    	</cmdp:Description>
+                        </cmdp:descriptions>
+                        <cmdp:Actor_Languages>
+                            <cmdp:descriptions>
+                                <cmdp:Description LanguageId=""/>
+                            </cmdp:descriptions>
+                            <cmdp:Actor_Language>
+                                <cmdp:Id>ISO639-3:nld</cmdp:Id>
+                                <cmdp:Name>Dutch</cmdp:Name>
+                                <cmdp:descriptions>
+                                    <cmdp:Description LanguageId=""/>
+                                </cmdp:descriptions>
+                            </cmdp:Actor_Language>
+                        </cmdp:Actor_Languages>
+                    </cmdp:Actor>
+                    <cmdp:Actor>
+                        <cmdp:Role>Interviewer</cmdp:Role>
+                        <cmdp:Name>Rob van Son</cmdp:Name>
+                        <cmdp:FullName>Rob van Son</cmdp:FullName>
+                        <cmdp:Code/>
+                        <cmdp:FamilySocialRole>Interviewer</cmdp:FamilySocialRole>
+                        <cmdp:EthnicGroup>Dutch</cmdp:EthnicGroup>
+                        <cmdp:Age>40</cmdp:Age>
+                        <cmdp:BirthDate>Unspecified</cmdp:BirthDate>
+                        <cmdp:Sex>Male</cmdp:Sex>
+                        <cmdp:Education>University</cmdp:Education>
+                        <cmdp:Anonymized>false</cmdp:Anonymized>
+                        <cmdp:Contact>
+                            <cmdp:Name/>
+                            <cmdp:Address/>
+                            <cmdp:Email/>
+                            <cmdp:Organisation/>
+                        </cmdp:Contact>
+                        <cmdp:Keys/>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                        <cmdp:Actor_Languages>
+                            <cmdp:descriptions>
+                                <cmdp:Description LanguageId=""/>
+                            </cmdp:descriptions>
+                            <cmdp:Actor_Language>
+                                <cmdp:Id>ISO639-3:nld</cmdp:Id>
+                                <cmdp:Name>Dutch</cmdp:Name>
+                                <cmdp:descriptions>
+                                    <cmdp:Description LanguageId="RFC1766:en-US">First Language</cmdp:Description>
+                                </cmdp:descriptions>
+                            </cmdp:Actor_Language>
+                        </cmdp:Actor_Languages>
+                    </cmdp:Actor>
+                    <cmdp:Actor>
+                        <cmdp:Role>Collector</cmdp:Role>
+                        <cmdp:Name>Rob van Son</cmdp:Name>
+                        <cmdp:FullName>Rob van Son</cmdp:FullName>
+                        <cmdp:Code>Unspecified</cmdp:Code>
+                        <cmdp:FamilySocialRole>Unspecified</cmdp:FamilySocialRole>
+                        <cmdp:EthnicGroup/>
+                        <cmdp:Age>Unspecified</cmdp:Age>
+                        <cmdp:BirthDate>Unspecified</cmdp:BirthDate>
+                        <cmdp:Sex>Unspecified</cmdp:Sex>
+                        <cmdp:Education/>
+                        <cmdp:Anonymized>false</cmdp:Anonymized>
+                        <cmdp:Contact>
+                            <cmdp:Name>Rob van Son</cmdp:Name>
+                            <cmdp:Address>IFA, Herengracht 338, NL-1016CG Amsterdam, The Netherlands</cmdp:Address>
+                            <cmdp:Email>Rob.van.Son@hum.uva.nl</cmdp:Email>
+                            <cmdp:Organisation>Institute of Phonetic Sciences/ACLC, Department of Linguistics, University of Amsterdam</cmdp:Organisation>
+                        </cmdp:Contact>
+                        <cmdp:Keys/>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                        <cmdp:Actor_Languages/>
+                    </cmdp:Actor>
+                    <cmdp:Actor>
+                        <cmdp:Role>Annotator</cmdp:Role>
+                        <cmdp:Name>Rob van Son</cmdp:Name>
+                        <cmdp:FullName>Rob van Son</cmdp:FullName>
+                        <cmdp:Code>Unspecified</cmdp:Code>
+                        <cmdp:FamilySocialRole>Unspecified</cmdp:FamilySocialRole>
+                        <cmdp:EthnicGroup>Unspecified</cmdp:EthnicGroup>
+                        <cmdp:Age>Unspecified</cmdp:Age>
+                        <cmdp:BirthDate>Unspecified</cmdp:BirthDate>
+                        <cmdp:Sex>Unspecified</cmdp:Sex>
+                        <cmdp:Education>Unspecified</cmdp:Education>
+                        <cmdp:Anonymized>false</cmdp:Anonymized>
+                        <cmdp:Contact>
+                            <cmdp:Name/>
+                            <cmdp:Address/>
+                            <cmdp:Email/>
+                            <cmdp:Organisation/>
+                        </cmdp:Contact>
+                        <cmdp:Keys/>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                        <cmdp:Actor_Languages/>
+                    </cmdp:Actor>
+                </cmdp:Actors>
+            </cmdp:MDGroup>
+            <cmdp:Resources>
+                <cmdp:MediaFile cmd:ref="d15964e478">
+                    <cmdp:ResourceLink>../SLspeech/sentences/fm/F20N/F20N1FY10A_fm.aifc</cmdp:ResourceLink>
+                    <cmdp:Type>audio</cmdp:Type>
+                    <cmdp:Format>audio/x-aiff</cmdp:Format>
+                    <cmdp:Size>1134212</cmdp:Size>
+                    <cmdp:Quality>5</cmdp:Quality>
+                    <cmdp:RecordingConditions>Medium= audio cd
+        			microphone= Sennheiser MKH 105 HF condenser and Shure SM10A dynamic
+        			noise= unspecified
+
+        			digitisation.recording= 44.1 kHz, 16 bit linear
+        			digitisation.processing= 
+        			digitisation.status=
+				</cmdp:RecordingConditions>
+                    <cmdp:TimePosition>
+                        <cmdp:Start>00:00:00:5053</cmdp:Start>
+                        <cmdp:End>00:00:12:3805</cmdp:End>
+                    </cmdp:TimePosition>
+                    <cmdp:Access>
+                        <cmdp:Availability>GNU General Public License</cmdp:Availability>
+                        <cmdp:Date>2002-11-01</cmdp:Date>
+                        <cmdp:Owner>Dutch Language Union</cmdp:Owner>
+                        <cmdp:Publisher>Chair of Phonetics, Department of Linguistics, Fac. of Humanities, University of Amsterdam</cmdp:Publisher>
+                        <cmdp:Contact>
+                            <cmdp:Name>Rob van Son</cmdp:Name>
+                            <cmdp:Address>Herengracht 338, NL-1016CG Amsterdam, The Netherlands</cmdp:Address>
+                            <cmdp:Email>Rob.van.Son@hum.uva.nl</cmdp:Email>
+                            <cmdp:Organisation>Institute of Phonetic Sciences/ACLC, University of amsterdam</cmdp:Organisation>
+                        </cmdp:Contact>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Access>
+                    <cmdp:descriptions>
+                        <cmdp:Description LanguageId="RFC1766:x-sil-dut">F20N, 1, F, Y   , 
+stijf rug dicht sok bak mun dwaald bak buurt smor</cmdp:Description>
+                    </cmdp:descriptions>
+                    <cmdp:Keys/>
+                </cmdp:MediaFile>
+                <cmdp:MediaFile cmd:ref="d15964e547">
+                    <cmdp:ResourceLink>../SLspeech/sentences/fm/F20N/F20N1FY11A_fm.aifc</cmdp:ResourceLink>
+                    <cmdp:Type>audio</cmdp:Type>
+                    <cmdp:Format>audio/x-aiff</cmdp:Format>
+                    <cmdp:Size>1102284</cmdp:Size>
+                    <cmdp:Quality>5</cmdp:Quality>
+                    <cmdp:RecordingConditions>Medium= audio cd
+        			microphone= Sennheiser MKH 105 HF condenser and Shure SM10A dynamic
+        			noise= unspecified
+
+        			digitisation.recording= 44.1 kHz, 16 bit linear
+        			digitisation.processing= 
+        			digitisation.status=
+				</cmdp:RecordingConditions>
+                    <cmdp:TimePosition>
+                        <cmdp:Start>00:00:00:5108</cmdp:Start>
+                        <cmdp:End>00:00:11:976</cmdp:End>
+                    </cmdp:TimePosition>
+                    <cmdp:Access>
+                        <cmdp:Availability>GNU General Public License</cmdp:Availability>
+                        <cmdp:Date>2002-11-01</cmdp:Date>
+                        <cmdp:Owner>Dutch Language Union</cmdp:Owner>
+                        <cmdp:Publisher>Chair of Phonetics, Department of Linguistics, Fac. of Humanities, University of Amsterdam</cmdp:Publisher>
+                        <cmdp:Contact>
+                            <cmdp:Name>Rob van Son</cmdp:Name>
+                            <cmdp:Address>Herengracht 338, NL-1016CG Amsterdam, The Netherlands</cmdp:Address>
+                            <cmdp:Email>Rob.van.Son@hum.uva.nl</cmdp:Email>
+                            <cmdp:Organisation>Institute of Phonetic Sciences/ACLC, University of amsterdam</cmdp:Organisation>
+                        </cmdp:Contact>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Access>
+                    <cmdp:descriptions>
+                        <cmdp:Description LanguageId="RFC1766:x-sil-dut">F20N, 1, F, Y   , 
+sjok teel waa tjuh vuh dun maan dui weg abbah</cmdp:Description>
+                    </cmdp:descriptions>
+                    <cmdp:Keys/>
+                </cmdp:MediaFile>
+                <cmdp:MediaFile cmd:ref="d15964e616">
+                    <cmdp:ResourceLink>../SLspeech/sentences/fm/F20N/F20N1FY12A_fm.aifc</cmdp:ResourceLink>
+                    <cmdp:Type>audio</cmdp:Type>
+                    <cmdp:Format>audio/x-aiff</cmdp:Format>
+                    <cmdp:Size>1068360</cmdp:Size>
+                    <cmdp:Quality>5</cmdp:Quality>
+                    <cmdp:RecordingConditions>Medium= audio cd
+        			microphone= Sennheiser MKH 105 HF condenser and Shure SM10A dynamic
+        			noise= unspecified
+
+        			digitisation.recording= 44.1 kHz, 16 bit linear
+        			digitisation.processing= 
+        			digitisation.status=
+				</cmdp:RecordingConditions>
+                    <cmdp:TimePosition>
+                        <cmdp:Start>00:00:00:516</cmdp:Start>
+                        <cmdp:End>00:00:11:536</cmdp:End>
+                    </cmdp:TimePosition>
+                    <cmdp:Access>
+                        <cmdp:Availability>GNU General Public License</cmdp:Availability>
+                        <cmdp:Date>2002-11-01</cmdp:Date>
+                        <cmdp:Owner>Dutch Language Union</cmdp:Owner>
+                        <cmdp:Publisher>Chair of Phonetics, Department of Linguistics, Fac. of Humanities, University of Amsterdam</cmdp:Publisher>
+                        <cmdp:Contact>
+                            <cmdp:Name>Rob van Son</cmdp:Name>
+                            <cmdp:Address>Herengracht 338, NL-1016CG Amsterdam, The Netherlands</cmdp:Address>
+                            <cmdp:Email>Rob.van.Son@hum.uva.nl</cmdp:Email>
+                            <cmdp:Organisation>Institute of Phonetic Sciences/ACLC, University of amsterdam</cmdp:Organisation>
+                        </cmdp:Contact>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Access>
+                    <cmdp:descriptions>
+                        <cmdp:Description LanguageId="RFC1766:x-sil-dut">F20N, 1, F, Y   , 
+aabaa bak vun drup nach wiet mid licht luh</cmdp:Description>
+                    </cmdp:descriptions>
+                    <cmdp:Keys/>
+                </cmdp:MediaFile>
+                <cmdp:MediaFile cmd:ref="d15964e685">
+                    <cmdp:ResourceLink>../SLspeech/sentences/fm/F20N/F20N1FY1A_fm.aifc</cmdp:ResourceLink>
+                    <cmdp:Type>audio</cmdp:Type>
+                    <cmdp:Format>audio/x-aiff</cmdp:Format>
+                    <cmdp:Size>1598226</cmdp:Size>
+                    <cmdp:Quality>5</cmdp:Quality>
+                    <cmdp:RecordingConditions>Medium= audio cd
+        			microphone= Sennheiser MKH 105 HF condenser and Shure SM10A dynamic
+        			noise= unspecified
+
+        			digitisation.recording= 44.1 kHz, 16 bit linear
+        			digitisation.processing= 
+        			digitisation.status=
+				</cmdp:RecordingConditions>
+                    <cmdp:TimePosition>
+                        <cmdp:Start>00:00:00:506</cmdp:Start>
+                        <cmdp:End>00:00:17:6031</cmdp:End>
+                    </cmdp:TimePosition>
+                    <cmdp:Access>
+                        <cmdp:Availability>GNU General Public License</cmdp:Availability>
+                        <cmdp:Date>2002-11-01</cmdp:Date>
+                        <cmdp:Owner>Dutch Language Union</cmdp:Owner>
+                        <cmdp:Publisher>Chair of Phonetics, Department of Linguistics, Fac. of Humanities, University of Amsterdam</cmdp:Publisher>
+                        <cmdp:Contact>
+                            <cmdp:Name>Rob van Son</cmdp:Name>
+                            <cmdp:Address>Herengracht 338, NL-1016CG Amsterdam, The Netherlands</cmdp:Address>
+                            <cmdp:Email>Rob.van.Son@hum.uva.nl</cmdp:Email>
+                            <cmdp:Organisation>Institute of Phonetic Sciences/ACLC, University of amsterdam</cmdp:Organisation>
+                        </cmdp:Contact>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Access>
+                    <cmdp:descriptions>
+                        <cmdp:Description LanguageId="RFC1766:x-sil-dut">F20N, 1, F, Y   , 
+schul dauw aadaa ruh vin zend wan noor moo zon</cmdp:Description>
+                    </cmdp:descriptions>
+                    <cmdp:Keys/>
+                </cmdp:MediaFile>
+                <cmdp:MediaFile cmd:ref="d15964e754">
+                    <cmdp:ResourceLink>../SLspeech/sentences/fm/F20N/F20N1FY2A_fm.aifc</cmdp:ResourceLink>
+                    <cmdp:Type>audio</cmdp:Type>
+                    <cmdp:Format>audio/x-aiff</cmdp:Format>
+                    <cmdp:Size>1396156</cmdp:Size>
+                    <cmdp:Quality>5</cmdp:Quality>
+                    <cmdp:RecordingConditions>Medium= audio cd
+        			microphone= Sennheiser MKH 105 HF condenser and Shure SM10A dynamic
+        			noise= unspecified
+
+        			digitisation.recording= 44.1 kHz, 16 bit linear
+        			digitisation.processing= 
+        			digitisation.status=
+				</cmdp:RecordingConditions>
+                    <cmdp:TimePosition>
+                        <cmdp:Start>00:00:00:496</cmdp:Start>
+                        <cmdp:End>00:00:15:2934</cmdp:End>
+                    </cmdp:TimePosition>
+                    <cmdp:Access>
+                        <cmdp:Availability>GNU General Public License</cmdp:Availability>
+                        <cmdp:Date>2002-11-01</cmdp:Date>
+                        <cmdp:Owner>Dutch Language Union</cmdp:Owner>
+                        <cmdp:Publisher>Chair of Phonetics, Department of Linguistics, Fac. of Humanities, University of Amsterdam</cmdp:Publisher>
+                        <cmdp:Contact>
+                            <cmdp:Name>Rob van Son</cmdp:Name>
+                            <cmdp:Address>Herengracht 338, NL-1016CG Amsterdam, The Netherlands</cmdp:Address>
+                            <cmdp:Email>Rob.van.Son@hum.uva.nl</cmdp:Email>
+                            <cmdp:Organisation>Institute of Phonetic Sciences/ACLC, University of amsterdam</cmdp:Organisation>
+                        </cmdp:Contact>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Access>
+                    <cmdp:descriptions>
+                        <cmdp:Description LanguageId="RFC1766:x-sil-dut">F20N, 1, F, Y   , 
+bin vak sterk zoo wak plaats kum pak dak kree</cmdp:Description>
+                    </cmdp:descriptions>
+                    <cmdp:Keys/>
+                </cmdp:MediaFile>
+                <cmdp:MediaFile cmd:ref="d15964e824">
+                    <cmdp:ResourceLink>../SLspeech/sentences/fm/F20N/F20N1FY3A_fm.aifc</cmdp:ResourceLink>
+                    <cmdp:Type>audio</cmdp:Type>
+                    <cmdp:Format>audio/x-aiff</cmdp:Format>
+                    <cmdp:Size>1324110</cmdp:Size>
+                    <cmdp:Quality>5</cmdp:Quality>
+                    <cmdp:RecordingConditions>Medium= audio cd
+        			microphone= Sennheiser MKH 105 HF condenser and Shure SM10A dynamic
+        			noise= unspecified
+
+        			digitisation.recording= 44.1 kHz, 16 bit linear
+        			digitisation.processing= 
+        			digitisation.status=
+				</cmdp:RecordingConditions>
+                    <cmdp:TimePosition>
+                        <cmdp:Start>00:00:00:5094</cmdp:Start>
+                        <cmdp:End>00:00:14:5046</cmdp:End>
+                    </cmdp:TimePosition>
+                    <cmdp:Access>
+                        <cmdp:Availability>GNU General Public License</cmdp:Availability>
+                        <cmdp:Date>2002-11-01</cmdp:Date>
+                        <cmdp:Owner>Dutch Language Union</cmdp:Owner>
+                        <cmdp:Publisher>Chair of Phonetics, Department of Linguistics, Fac. of Humanities, University of Amsterdam</cmdp:Publisher>
+                        <cmdp:Contact>
+                            <cmdp:Name>Rob van Son</cmdp:Name>
+                            <cmdp:Address>Herengracht 338, NL-1016CG Amsterdam, The Netherlands</cmdp:Address>
+                            <cmdp:Email>Rob.van.Son@hum.uva.nl</cmdp:Email>
+                            <cmdp:Organisation>Institute of Phonetic Sciences/ACLC, University of amsterdam</cmdp:Organisation>
+                        </cmdp:Contact>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Access>
+                    <cmdp:descriptions>
+                        <cmdp:Description LanguageId="RFC1766:x-sil-dut">F20N, 1, F, Y   , 
+zee lun neer maal braa zich dak munt stil buh</cmdp:Description>
+                    </cmdp:descriptions>
+                    <cmdp:Keys/>
+                </cmdp:MediaFile>
+                <cmdp:MediaFile cmd:ref="d15964e893">
+                    <cmdp:ResourceLink>../SLspeech/sentences/fm/F20N/F20N1FY4A_fm.aifc</cmdp:ResourceLink>
+                    <cmdp:Type>audio</cmdp:Type>
+                    <cmdp:Format>audio/x-aiff</cmdp:Format>
+                    <cmdp:Size>1298420</cmdp:Size>
+                    <cmdp:Quality>5</cmdp:Quality>
+                    <cmdp:RecordingConditions>Medium= audio cd
+        			microphone= Sennheiser MKH 105 HF condenser and Shure SM10A dynamic
+        			noise= unspecified
+
+        			digitisation.recording= 44.1 kHz, 16 bit linear
+        			digitisation.processing= 
+        			digitisation.status=
+				</cmdp:RecordingConditions>
+                    <cmdp:TimePosition>
+                        <cmdp:Start>00:00:00:486</cmdp:Start>
+                        <cmdp:End>00:00:14:2222</cmdp:End>
+                    </cmdp:TimePosition>
+                    <cmdp:Access>
+                        <cmdp:Availability>GNU General Public License</cmdp:Availability>
+                        <cmdp:Date>2002-11-01</cmdp:Date>
+                        <cmdp:Owner>Dutch Language Union</cmdp:Owner>
+                        <cmdp:Publisher>Chair of Phonetics, Department of Linguistics, Fac. of Humanities, University of Amsterdam</cmdp:Publisher>
+                        <cmdp:Contact>
+                            <cmdp:Name>Rob van Son</cmdp:Name>
+                            <cmdp:Address>Herengracht 338, NL-1016CG Amsterdam, The Netherlands</cmdp:Address>
+                            <cmdp:Email>Rob.van.Son@hum.uva.nl</cmdp:Email>
+                            <cmdp:Organisation>Institute of Phonetic Sciences/ACLC, University of amsterdam</cmdp:Organisation>
+                        </cmdp:Contact>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Access>
+                    <cmdp:descriptions>
+                        <cmdp:Description LanguageId="RFC1766:x-sil-dut">F20N, 1, F, Y   , 
+trek nun bloed tuu attah twis rug tak rop kas</cmdp:Description>
+                    </cmdp:descriptions>
+                    <cmdp:Keys/>
+                </cmdp:MediaFile>
+                <cmdp:MediaFile cmd:ref="d15964e962">
+                    <cmdp:ResourceLink>../SLspeech/sentences/fm/F20N/F20N1FY5A_fm.aifc</cmdp:ResourceLink>
+                    <cmdp:Type>audio</cmdp:Type>
+                    <cmdp:Format>audio/x-aiff</cmdp:Format>
+                    <cmdp:Size>1341552</cmdp:Size>
+                    <cmdp:Quality>5</cmdp:Quality>
+                    <cmdp:RecordingConditions>Medium= audio cd
+        			microphone= Sennheiser MKH 105 HF condenser and Shure SM10A dynamic
+        			noise= unspecified
+
+        			digitisation.recording= 44.1 kHz, 16 bit linear
+        			digitisation.processing= 
+        			digitisation.status=
+				</cmdp:RecordingConditions>
+                    <cmdp:TimePosition>
+                        <cmdp:Start>00:00:00:5002</cmdp:Start>
+                        <cmdp:End>00:00:14:7166</cmdp:End>
+                    </cmdp:TimePosition>
+                    <cmdp:Access>
+                        <cmdp:Availability>GNU General Public License</cmdp:Availability>
+                        <cmdp:Date>2002-11-01</cmdp:Date>
+                        <cmdp:Owner>Dutch Language Union</cmdp:Owner>
+                        <cmdp:Publisher>Chair of Phonetics, Department of Linguistics, Fac. of Humanities, University of Amsterdam</cmdp:Publisher>
+                        <cmdp:Contact>
+                            <cmdp:Name>Rob van Son</cmdp:Name>
+                            <cmdp:Address>Herengracht 338, NL-1016CG Amsterdam, The Netherlands</cmdp:Address>
+                            <cmdp:Email>Rob.van.Son@hum.uva.nl</cmdp:Email>
+                            <cmdp:Organisation>Institute of Phonetic Sciences/ACLC, University of amsterdam</cmdp:Organisation>
+                        </cmdp:Contact>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Access>
+                    <cmdp:descriptions>
+                        <cmdp:Description LanguageId="RFC1766:x-sil-dut">F20N, 1, F, Y   , 
+dak ree kwaa fluit doods jus addah vur voo guns</cmdp:Description>
+                    </cmdp:descriptions>
+                    <cmdp:Keys/>
+                </cmdp:MediaFile>
+                <cmdp:MediaFile cmd:ref="d15964e1031">
+                    <cmdp:ResourceLink>../SLspeech/sentences/fm/F20N/F20N1FY6A_fm.aifc</cmdp:ResourceLink>
+                    <cmdp:Type>audio</cmdp:Type>
+                    <cmdp:Format>audio/x-aiff</cmdp:Format>
+                    <cmdp:Size>1226804</cmdp:Size>
+                    <cmdp:Quality>5</cmdp:Quality>
+                    <cmdp:RecordingConditions>Medium= audio cd
+        			microphone= Sennheiser MKH 105 HF condenser and Shure SM10A dynamic
+        			noise= unspecified
+
+        			digitisation.recording= 44.1 kHz, 16 bit linear
+        			digitisation.processing= 
+        			digitisation.status=
+				</cmdp:RecordingConditions>
+                    <cmdp:TimePosition>
+                        <cmdp:Start>00:00:00:4658</cmdp:Start>
+                        <cmdp:End>00:00:13:4117</cmdp:End>
+                    </cmdp:TimePosition>
+                    <cmdp:Access>
+                        <cmdp:Availability>GNU General Public License</cmdp:Availability>
+                        <cmdp:Date>2002-11-01</cmdp:Date>
+                        <cmdp:Owner>Dutch Language Union</cmdp:Owner>
+                        <cmdp:Publisher>Chair of Phonetics, Department of Linguistics, Fac. of Humanities, University of Amsterdam</cmdp:Publisher>
+                        <cmdp:Contact>
+                            <cmdp:Name>Rob van Son</cmdp:Name>
+                            <cmdp:Address>Herengracht 338, NL-1016CG Amsterdam, The Netherlands</cmdp:Address>
+                            <cmdp:Email>Rob.van.Son@hum.uva.nl</cmdp:Email>
+                            <cmdp:Organisation>Institute of Phonetic Sciences/ACLC, University of amsterdam</cmdp:Organisation>
+                        </cmdp:Contact>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Access>
+                    <cmdp:descriptions>
+                        <cmdp:Description LanguageId="RFC1766:x-sil-dut">F20N, 1, F, Y   , 
+guh kun luk pul dig sun rekt tun hie too</cmdp:Description>
+                    </cmdp:descriptions>
+                    <cmdp:Keys/>
+                </cmdp:MediaFile>
+                <cmdp:MediaFile cmd:ref="d15964e1100">
+                    <cmdp:ResourceLink>../SLspeech/sentences/fm/F20N/F20N1FY7A_fm.aifc</cmdp:ResourceLink>
+                    <cmdp:Type>audio</cmdp:Type>
+                    <cmdp:Format>audio/x-aiff</cmdp:Format>
+                    <cmdp:Size>1282198</cmdp:Size>
+                    <cmdp:Quality>5</cmdp:Quality>
+                    <cmdp:RecordingConditions>Medium= audio cd
+        			microphone= Sennheiser MKH 105 HF condenser and Shure SM10A dynamic
+        			noise= unspecified
+
+        			digitisation.recording= 44.1 kHz, 16 bit linear
+        			digitisation.processing= 
+        			digitisation.status=
+				</cmdp:RecordingConditions>
+                    <cmdp:TimePosition>
+                        <cmdp:Start>00:00:00:529</cmdp:Start>
+                        <cmdp:End>00:00:14:0067</cmdp:End>
+                    </cmdp:TimePosition>
+                    <cmdp:Access>
+                        <cmdp:Availability>GNU General Public License</cmdp:Availability>
+                        <cmdp:Date>2002-11-01</cmdp:Date>
+                        <cmdp:Owner>Dutch Language Union</cmdp:Owner>
+                        <cmdp:Publisher>Chair of Phonetics, Department of Linguistics, Fac. of Humanities, University of Amsterdam</cmdp:Publisher>
+                        <cmdp:Contact>
+                            <cmdp:Name>Rob van Son</cmdp:Name>
+                            <cmdp:Address>Herengracht 338, NL-1016CG Amsterdam, The Netherlands</cmdp:Address>
+                            <cmdp:Email>Rob.van.Son@hum.uva.nl</cmdp:Email>
+                            <cmdp:Organisation>Institute of Phonetic Sciences/ACLC, University of amsterdam</cmdp:Organisation>
+                        </cmdp:Contact>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Access>
+                    <cmdp:descriptions>
+                        <cmdp:Description LanguageId="RFC1766:x-sil-dut">F20N, 1, F, Y   , 
+staan kuh dong gul on zou smeek lost kooj stuh</cmdp:Description>
+                    </cmdp:descriptions>
+                    <cmdp:Keys/>
+                </cmdp:MediaFile>
+                <cmdp:MediaFile cmd:ref="d15964e1169">
+                    <cmdp:ResourceLink>../SLspeech/sentences/fm/F20N/F20N1FY8A_fm.aifc</cmdp:ResourceLink>
+                    <cmdp:Type>audio</cmdp:Type>
+                    <cmdp:Format>audio/x-aiff</cmdp:Format>
+                    <cmdp:Size>1229176</cmdp:Size>
+                    <cmdp:Quality>5</cmdp:Quality>
+                    <cmdp:RecordingConditions>Medium= audio cd
+        			microphone= Sennheiser MKH 105 HF condenser and Shure SM10A dynamic
+        			noise= unspecified
+
+        			digitisation.recording= 44.1 kHz, 16 bit linear
+        			digitisation.processing= 
+        			digitisation.status=
+				</cmdp:RecordingConditions>
+                    <cmdp:TimePosition>
+                        <cmdp:Start>00:00:00:4244</cmdp:Start>
+                        <cmdp:End>00:00:13:5597</cmdp:End>
+                    </cmdp:TimePosition>
+                    <cmdp:Access>
+                        <cmdp:Availability>GNU General Public License</cmdp:Availability>
+                        <cmdp:Date>2002-11-01</cmdp:Date>
+                        <cmdp:Owner>Dutch Language Union</cmdp:Owner>
+                        <cmdp:Publisher>Chair of Phonetics, Department of Linguistics, Fac. of Humanities, University of Amsterdam</cmdp:Publisher>
+                        <cmdp:Contact>
+                            <cmdp:Name>Rob van Son</cmdp:Name>
+                            <cmdp:Address>Herengracht 338, NL-1016CG Amsterdam, The Netherlands</cmdp:Address>
+                            <cmdp:Email>Rob.van.Son@hum.uva.nl</cmdp:Email>
+                            <cmdp:Organisation>Institute of Phonetic Sciences/ACLC, University of amsterdam</cmdp:Organisation>
+                        </cmdp:Contact>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Access>
+                    <cmdp:descriptions>
+                        <cmdp:Description LanguageId="RFC1766:x-sil-dut">F20N, 1, F, Y   , 
+heen roo meis daar run oo boom gun vrijd naa</cmdp:Description>
+                    </cmdp:descriptions>
+                    <cmdp:Keys/>
+                </cmdp:MediaFile>
+                <cmdp:MediaFile cmd:ref="d15964e1239">
+                    <cmdp:ResourceLink>../SLspeech/sentences/fm/F20N/F20N1FY9A_fm.aifc</cmdp:ResourceLink>
+                    <cmdp:Type>audio</cmdp:Type>
+                    <cmdp:Format>audio/x-aiff</cmdp:Format>
+                    <cmdp:Size>1190400</cmdp:Size>
+                    <cmdp:Quality>5</cmdp:Quality>
+                    <cmdp:RecordingConditions>Medium= audio cd
+        			microphone= Sennheiser MKH 105 HF condenser and Shure SM10A dynamic
+        			noise= unspecified
+
+        			digitisation.recording= 44.1 kHz, 16 bit linear
+        			digitisation.processing= 
+        			digitisation.status=
+				</cmdp:RecordingConditions>
+                    <cmdp:TimePosition>
+                        <cmdp:Start>00:00:00:486</cmdp:Start>
+                        <cmdp:End>00:00:12:9793</cmdp:End>
+                    </cmdp:TimePosition>
+                    <cmdp:Access>
+                        <cmdp:Availability>GNU General Public License</cmdp:Availability>
+                        <cmdp:Date>2002-11-01</cmdp:Date>
+                        <cmdp:Owner>Dutch Language Union</cmdp:Owner>
+                        <cmdp:Publisher>Chair of Phonetics, Department of Linguistics, Fac. of Humanities, University of Amsterdam</cmdp:Publisher>
+                        <cmdp:Contact>
+                            <cmdp:Name>Rob van Son</cmdp:Name>
+                            <cmdp:Address>Herengracht 338, NL-1016CG Amsterdam, The Netherlands</cmdp:Address>
+                            <cmdp:Email>Rob.van.Son@hum.uva.nl</cmdp:Email>
+                            <cmdp:Organisation>Institute of Phonetic Sciences/ACLC, University of amsterdam</cmdp:Organisation>
+                        </cmdp:Contact>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Access>
+                    <cmdp:descriptions>
+                        <cmdp:Description LanguageId="RFC1766:x-sil-dut">F20N, 1, F, Y   , 
+tus bang stam wind gaa vlak stie ring hee zijn</cmdp:Description>
+                    </cmdp:descriptions>
+                    <cmdp:Keys/>
+                </cmdp:MediaFile>
+                <cmdp:WrittenResource cmd:ref="d15964e1308">
+                    <cmdp:ResourceLink>../SLcorpus/Labels/sentences/F20N/phoneme/F20N1FY10A_JP_phoneme.txt</cmdp:ResourceLink>
+                    <cmdp:MediaResourceLink>../SLspeech/sentences/fm/F20N/F20N1FY10A_fm.aifc</cmdp:MediaResourceLink>
+                    <cmdp:Date>2002-11-01</cmdp:Date>
+                    <cmdp:Type>Annotation</cmdp:Type>
+                    <cmdp:SubType>phonemic</cmdp:SubType>
+                    <cmdp:Format>text/plain</cmdp:Format>
+                    <cmdp:Size>Unspecified</cmdp:Size>
+                    <cmdp:Derivation>Annotation</cmdp:Derivation>
+                    <cmdp:CharacterEncoding/>
+                    <cmdp:ContentEncoding/>
+                    <cmdp:LanguageId>RFC1766:x-sil-dut</cmdp:LanguageId>
+                    <cmdp:Anonymized>false</cmdp:Anonymized>
+                    <cmdp:Validation>
+                        <cmdp:Type>Unspecified</cmdp:Type>
+                        <cmdp:Methodology>Unspecified</cmdp:Methodology>
+                        <cmdp:Level>Unspecified</cmdp:Level>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Validation>
+                    <cmdp:Access>
+                        <cmdp:Availability>GNU General Public License</cmdp:Availability>
+                        <cmdp:Date>2002-11-01</cmdp:Date>
+                        <cmdp:Owner>Dutch Language Union</cmdp:Owner>
+                        <cmdp:Publisher>Chair of Phonetics, Department of Linguistics, Fac. of Humanities, University of Amsterdam</cmdp:Publisher>
+                        <cmdp:Contact>
+                            <cmdp:Name>Rob van Son</cmdp:Name>
+                            <cmdp:Address>Herengracht 338, NL-1016CG Amsterdam, The Netherlands</cmdp:Address>
+                            <cmdp:Email>Rob.van.Son@hum.uva.nl</cmdp:Email>
+                            <cmdp:Organisation>Institute of Phonetic Sciences/ACLC, University of amsterdam</cmdp:Organisation>
+                        </cmdp:Contact>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Access>
+                    <cmdp:descriptions>
+                        <cmdp:Description LanguageId="RFC1766:en-US">Praat label file, aligned on phonemes</cmdp:Description>
+                    </cmdp:descriptions>
+                    <cmdp:Keys/>
+                </cmdp:WrittenResource>
+                <cmdp:WrittenResource cmd:ref="d15964e1399">
+                    <cmdp:ResourceLink>../SLcorpus/Labels/sentences/F20N/translit/F20N1FY10A_translit.txt</cmdp:ResourceLink>
+                    <cmdp:MediaResourceLink>../SLspeech/sentences/fm/F20N/F20N1FY10A_fm.aifc</cmdp:MediaResourceLink>
+                    <cmdp:Date>2002-11-01</cmdp:Date>
+                    <cmdp:Type>Annotation</cmdp:Type>
+                    <cmdp:SubType>orthographic</cmdp:SubType>
+                    <cmdp:Format>text/plain</cmdp:Format>
+                    <cmdp:Size>Unspecified</cmdp:Size>
+                    <cmdp:Derivation>Annotation</cmdp:Derivation>
+                    <cmdp:CharacterEncoding/>
+                    <cmdp:ContentEncoding/>
+                    <cmdp:LanguageId>RFC1766:x-sil-dut</cmdp:LanguageId>
+                    <cmdp:Anonymized>false</cmdp:Anonymized>
+                    <cmdp:Validation>
+                        <cmdp:Type>Unspecified</cmdp:Type>
+                        <cmdp:Methodology>Unspecified</cmdp:Methodology>
+                        <cmdp:Level>Unspecified</cmdp:Level>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Validation>
+                    <cmdp:Access>
+                        <cmdp:Availability>GNU General Public License</cmdp:Availability>
+                        <cmdp:Date>2002-11-01</cmdp:Date>
+                        <cmdp:Owner>Dutch Language Union</cmdp:Owner>
+                        <cmdp:Publisher>Chair of Phonetics, Department of Linguistics, Fac. of Humanities, University of Amsterdam</cmdp:Publisher>
+                        <cmdp:Contact>
+                            <cmdp:Name>Rob van Son</cmdp:Name>
+                            <cmdp:Address>Herengracht 338, NL-1016CG Amsterdam, The Netherlands</cmdp:Address>
+                            <cmdp:Email>Rob.van.Son@hum.uva.nl</cmdp:Email>
+                            <cmdp:Organisation>Institute of Phonetic Sciences/ACLC, University of amsterdam</cmdp:Organisation>
+                        </cmdp:Contact>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Access>
+                    <cmdp:descriptions>
+                        <cmdp:Description LanguageId="RFC1766:en-US">Praat label file, aligned on sentences:
+F20N, 1, F, Y   , 
+stijf rug dicht sok bak mun dwaald bak buurt smor</cmdp:Description>
+                    </cmdp:descriptions>
+                    <cmdp:Keys/>
+                </cmdp:WrittenResource>
+                <cmdp:WrittenResource cmd:ref="d15964e1490">
+                    <cmdp:ResourceLink>../SLcorpus/Labels/sentences/F20N/phoneme/F20N1FY11A_JB_phoneme.txt</cmdp:ResourceLink>
+                    <cmdp:MediaResourceLink>../SLspeech/sentences/fm/F20N/F20N1FY11A_fm.aifc</cmdp:MediaResourceLink>
+                    <cmdp:Date>2002-11-01</cmdp:Date>
+                    <cmdp:Type>Annotation</cmdp:Type>
+                    <cmdp:SubType>phonemic</cmdp:SubType>
+                    <cmdp:Format>text/plain</cmdp:Format>
+                    <cmdp:Size>Unspecified</cmdp:Size>
+                    <cmdp:Derivation>Annotation</cmdp:Derivation>
+                    <cmdp:CharacterEncoding/>
+                    <cmdp:ContentEncoding/>
+                    <cmdp:LanguageId>RFC1766:x-sil-dut</cmdp:LanguageId>
+                    <cmdp:Anonymized>false</cmdp:Anonymized>
+                    <cmdp:Validation>
+                        <cmdp:Type>Unspecified</cmdp:Type>
+                        <cmdp:Methodology>Unspecified</cmdp:Methodology>
+                        <cmdp:Level>Unspecified</cmdp:Level>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Validation>
+                    <cmdp:Access>
+                        <cmdp:Availability>GNU General Public License</cmdp:Availability>
+                        <cmdp:Date>2002-11-01</cmdp:Date>
+                        <cmdp:Owner>Dutch Language Union</cmdp:Owner>
+                        <cmdp:Publisher>Chair of Phonetics, Department of Linguistics, Fac. of Humanities, University of Amsterdam</cmdp:Publisher>
+                        <cmdp:Contact>
+                            <cmdp:Name>Rob van Son</cmdp:Name>
+                            <cmdp:Address>Herengracht 338, NL-1016CG Amsterdam, The Netherlands</cmdp:Address>
+                            <cmdp:Email>Rob.van.Son@hum.uva.nl</cmdp:Email>
+                            <cmdp:Organisation>Institute of Phonetic Sciences/ACLC, University of amsterdam</cmdp:Organisation>
+                        </cmdp:Contact>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Access>
+                    <cmdp:descriptions>
+                        <cmdp:Description LanguageId="RFC1766:en-US">Praat label file, aligned on phonemes</cmdp:Description>
+                    </cmdp:descriptions>
+                    <cmdp:Keys/>
+                </cmdp:WrittenResource>
+                <cmdp:WrittenResource cmd:ref="d15964e1581">
+                    <cmdp:ResourceLink>../SLcorpus/Labels/sentences/F20N/translit/F20N1FY11A_translit.txt</cmdp:ResourceLink>
+                    <cmdp:MediaResourceLink>../SLspeech/sentences/fm/F20N/F20N1FY11A_fm.aifc</cmdp:MediaResourceLink>
+                    <cmdp:Date>2002-11-01</cmdp:Date>
+                    <cmdp:Type>Annotation</cmdp:Type>
+                    <cmdp:SubType>orthographic</cmdp:SubType>
+                    <cmdp:Format>text/plain</cmdp:Format>
+                    <cmdp:Size>Unspecified</cmdp:Size>
+                    <cmdp:Derivation>Annotation</cmdp:Derivation>
+                    <cmdp:CharacterEncoding/>
+                    <cmdp:ContentEncoding/>
+                    <cmdp:LanguageId>RFC1766:x-sil-dut</cmdp:LanguageId>
+                    <cmdp:Anonymized>false</cmdp:Anonymized>
+                    <cmdp:Validation>
+                        <cmdp:Type>Unspecified</cmdp:Type>
+                        <cmdp:Methodology>Unspecified</cmdp:Methodology>
+                        <cmdp:Level>Unspecified</cmdp:Level>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Validation>
+                    <cmdp:Access>
+                        <cmdp:Availability>GNU General Public License</cmdp:Availability>
+                        <cmdp:Date>2002-11-01</cmdp:Date>
+                        <cmdp:Owner>Dutch Language Union</cmdp:Owner>
+                        <cmdp:Publisher>Chair of Phonetics, Department of Linguistics, Fac. of Humanities, University of Amsterdam</cmdp:Publisher>
+                        <cmdp:Contact>
+                            <cmdp:Name>Rob van Son</cmdp:Name>
+                            <cmdp:Address>Herengracht 338, NL-1016CG Amsterdam, The Netherlands</cmdp:Address>
+                            <cmdp:Email>Rob.van.Son@hum.uva.nl</cmdp:Email>
+                            <cmdp:Organisation>Institute of Phonetic Sciences/ACLC, University of amsterdam</cmdp:Organisation>
+                        </cmdp:Contact>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Access>
+                    <cmdp:descriptions>
+                        <cmdp:Description LanguageId="RFC1766:en-US">Praat label file, aligned on sentences:
+F20N, 1, F, Y   , 
+sjok teel waa tjuh vuh dun maan dui weg abbah</cmdp:Description>
+                    </cmdp:descriptions>
+                    <cmdp:Keys/>
+                </cmdp:WrittenResource>
+                <cmdp:WrittenResource cmd:ref="d15964e1672">
+                    <cmdp:ResourceLink>../SLcorpus/Labels/sentences/F20N/phoneme/F20N1FY12A_NR_phoneme.txt</cmdp:ResourceLink>
+                    <cmdp:MediaResourceLink>../SLspeech/sentences/fm/F20N/F20N1FY12A_fm.aifc</cmdp:MediaResourceLink>
+                    <cmdp:Date>2002-11-01</cmdp:Date>
+                    <cmdp:Type>Annotation</cmdp:Type>
+                    <cmdp:SubType>phonemic</cmdp:SubType>
+                    <cmdp:Format>text/plain</cmdp:Format>
+                    <cmdp:Size>Unspecified</cmdp:Size>
+                    <cmdp:Derivation>Annotation</cmdp:Derivation>
+                    <cmdp:CharacterEncoding/>
+                    <cmdp:ContentEncoding/>
+                    <cmdp:LanguageId>RFC1766:x-sil-dut</cmdp:LanguageId>
+                    <cmdp:Anonymized>false</cmdp:Anonymized>
+                    <cmdp:Validation>
+                        <cmdp:Type>Unspecified</cmdp:Type>
+                        <cmdp:Methodology>Unspecified</cmdp:Methodology>
+                        <cmdp:Level>Unspecified</cmdp:Level>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Validation>
+                    <cmdp:Access>
+                        <cmdp:Availability>GNU General Public License</cmdp:Availability>
+                        <cmdp:Date>2002-11-01</cmdp:Date>
+                        <cmdp:Owner>Dutch Language Union</cmdp:Owner>
+                        <cmdp:Publisher>Chair of Phonetics, Department of Linguistics, Fac. of Humanities, University of Amsterdam</cmdp:Publisher>
+                        <cmdp:Contact>
+                            <cmdp:Name>Rob van Son</cmdp:Name>
+                            <cmdp:Address>Herengracht 338, NL-1016CG Amsterdam, The Netherlands</cmdp:Address>
+                            <cmdp:Email>Rob.van.Son@hum.uva.nl</cmdp:Email>
+                            <cmdp:Organisation>Institute of Phonetic Sciences/ACLC, University of amsterdam</cmdp:Organisation>
+                        </cmdp:Contact>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Access>
+                    <cmdp:descriptions>
+                        <cmdp:Description LanguageId="RFC1766:en-US">Praat label file, aligned on phonemes</cmdp:Description>
+                    </cmdp:descriptions>
+                    <cmdp:Keys/>
+                </cmdp:WrittenResource>
+                <cmdp:WrittenResource cmd:ref="d15964e1764">
+                    <cmdp:ResourceLink>../SLcorpus/Labels/sentences/F20N/translit/F20N1FY12A_translit.txt</cmdp:ResourceLink>
+                    <cmdp:MediaResourceLink>../SLspeech/sentences/fm/F20N/F20N1FY12A_fm.aifc</cmdp:MediaResourceLink>
+                    <cmdp:Date>2002-11-01</cmdp:Date>
+                    <cmdp:Type>Annotation</cmdp:Type>
+                    <cmdp:SubType>orthographic</cmdp:SubType>
+                    <cmdp:Format>text/plain</cmdp:Format>
+                    <cmdp:Size>Unspecified</cmdp:Size>
+                    <cmdp:Derivation>Annotation</cmdp:Derivation>
+                    <cmdp:CharacterEncoding/>
+                    <cmdp:ContentEncoding/>
+                    <cmdp:LanguageId>RFC1766:x-sil-dut</cmdp:LanguageId>
+                    <cmdp:Anonymized>false</cmdp:Anonymized>
+                    <cmdp:Validation>
+                        <cmdp:Type>Unspecified</cmdp:Type>
+                        <cmdp:Methodology>Unspecified</cmdp:Methodology>
+                        <cmdp:Level>Unspecified</cmdp:Level>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Validation>
+                    <cmdp:Access>
+                        <cmdp:Availability>GNU General Public License</cmdp:Availability>
+                        <cmdp:Date>2002-11-01</cmdp:Date>
+                        <cmdp:Owner>Dutch Language Union</cmdp:Owner>
+                        <cmdp:Publisher>Chair of Phonetics, Department of Linguistics, Fac. of Humanities, University of Amsterdam</cmdp:Publisher>
+                        <cmdp:Contact>
+                            <cmdp:Name>Rob van Son</cmdp:Name>
+                            <cmdp:Address>Herengracht 338, NL-1016CG Amsterdam, The Netherlands</cmdp:Address>
+                            <cmdp:Email>Rob.van.Son@hum.uva.nl</cmdp:Email>
+                            <cmdp:Organisation>Institute of Phonetic Sciences/ACLC, University of amsterdam</cmdp:Organisation>
+                        </cmdp:Contact>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Access>
+                    <cmdp:descriptions>
+                        <cmdp:Description LanguageId="RFC1766:en-US">Praat label file, aligned on sentences:
+F20N, 1, F, Y   , 
+aabaa bak vun drup nach wiet mid licht luh</cmdp:Description>
+                    </cmdp:descriptions>
+                    <cmdp:Keys/>
+                </cmdp:WrittenResource>
+                <cmdp:WrittenResource cmd:ref="d15964e1855">
+                    <cmdp:ResourceLink>../SLcorpus/Labels/sentences/F20N/phoneme/F20N1FY1A_NR_phoneme.txt</cmdp:ResourceLink>
+                    <cmdp:MediaResourceLink>../SLspeech/sentences/fm/F20N/F20N1FY1A_fm.aifc</cmdp:MediaResourceLink>
+                    <cmdp:Date>2002-11-01</cmdp:Date>
+                    <cmdp:Type>Annotation</cmdp:Type>
+                    <cmdp:SubType>phonemic</cmdp:SubType>
+                    <cmdp:Format>text/plain</cmdp:Format>
+                    <cmdp:Size>Unspecified</cmdp:Size>
+                    <cmdp:Derivation>Annotation</cmdp:Derivation>
+                    <cmdp:CharacterEncoding/>
+                    <cmdp:ContentEncoding/>
+                    <cmdp:LanguageId>RFC1766:x-sil-dut</cmdp:LanguageId>
+                    <cmdp:Anonymized>false</cmdp:Anonymized>
+                    <cmdp:Validation>
+                        <cmdp:Type>Unspecified</cmdp:Type>
+                        <cmdp:Methodology>Unspecified</cmdp:Methodology>
+                        <cmdp:Level>Unspecified</cmdp:Level>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Validation>
+                    <cmdp:Access>
+                        <cmdp:Availability>GNU General Public License</cmdp:Availability>
+                        <cmdp:Date>2002-11-01</cmdp:Date>
+                        <cmdp:Owner>Dutch Language Union</cmdp:Owner>
+                        <cmdp:Publisher>Chair of Phonetics, Department of Linguistics, Fac. of Humanities, University of Amsterdam</cmdp:Publisher>
+                        <cmdp:Contact>
+                            <cmdp:Name>Rob van Son</cmdp:Name>
+                            <cmdp:Address>Herengracht 338, NL-1016CG Amsterdam, The Netherlands</cmdp:Address>
+                            <cmdp:Email>Rob.van.Son@hum.uva.nl</cmdp:Email>
+                            <cmdp:Organisation>Institute of Phonetic Sciences/ACLC, University of amsterdam</cmdp:Organisation>
+                        </cmdp:Contact>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Access>
+                    <cmdp:descriptions>
+                        <cmdp:Description LanguageId="RFC1766:en-US">Praat label file, aligned on phonemes</cmdp:Description>
+                    </cmdp:descriptions>
+                    <cmdp:Keys/>
+                </cmdp:WrittenResource>
+                <cmdp:WrittenResource cmd:ref="d15964e1946">
+                    <cmdp:ResourceLink>../SLcorpus/Labels/sentences/F20N/translit/F20N1FY1A_translit.txt</cmdp:ResourceLink>
+                    <cmdp:MediaResourceLink>../SLspeech/sentences/fm/F20N/F20N1FY1A_fm.aifc</cmdp:MediaResourceLink>
+                    <cmdp:Date>2002-11-01</cmdp:Date>
+                    <cmdp:Type>Annotation</cmdp:Type>
+                    <cmdp:SubType>orthographic</cmdp:SubType>
+                    <cmdp:Format>text/plain</cmdp:Format>
+                    <cmdp:Size>Unspecified</cmdp:Size>
+                    <cmdp:Derivation>Annotation</cmdp:Derivation>
+                    <cmdp:CharacterEncoding/>
+                    <cmdp:ContentEncoding/>
+                    <cmdp:LanguageId>RFC1766:x-sil-dut</cmdp:LanguageId>
+                    <cmdp:Anonymized>false</cmdp:Anonymized>
+                    <cmdp:Validation>
+                        <cmdp:Type>Unspecified</cmdp:Type>
+                        <cmdp:Methodology>Unspecified</cmdp:Methodology>
+                        <cmdp:Level>Unspecified</cmdp:Level>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Validation>
+                    <cmdp:Access>
+                        <cmdp:Availability>GNU General Public License</cmdp:Availability>
+                        <cmdp:Date>2002-11-01</cmdp:Date>
+                        <cmdp:Owner>Dutch Language Union</cmdp:Owner>
+                        <cmdp:Publisher>Chair of Phonetics, Department of Linguistics, Fac. of Humanities, University of Amsterdam</cmdp:Publisher>
+                        <cmdp:Contact>
+                            <cmdp:Name>Rob van Son</cmdp:Name>
+                            <cmdp:Address>Herengracht 338, NL-1016CG Amsterdam, The Netherlands</cmdp:Address>
+                            <cmdp:Email>Rob.van.Son@hum.uva.nl</cmdp:Email>
+                            <cmdp:Organisation>Institute of Phonetic Sciences/ACLC, University of amsterdam</cmdp:Organisation>
+                        </cmdp:Contact>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Access>
+                    <cmdp:descriptions>
+                        <cmdp:Description LanguageId="RFC1766:en-US">Praat label file, aligned on sentences:
+F20N, 1, F, Y   , 
+schul dauw aadaa ruh vin zend wan noor moo zon</cmdp:Description>
+                    </cmdp:descriptions>
+                    <cmdp:Keys/>
+                </cmdp:WrittenResource>
+                <cmdp:WrittenResource cmd:ref="d15964e2037">
+                    <cmdp:ResourceLink>../SLcorpus/Labels/sentences/F20N/phoneme/F20N1FY2A_NR_phoneme.txt</cmdp:ResourceLink>
+                    <cmdp:MediaResourceLink>../SLspeech/sentences/fm/F20N/F20N1FY2A_fm.aifc</cmdp:MediaResourceLink>
+                    <cmdp:Date>2002-11-01</cmdp:Date>
+                    <cmdp:Type>Annotation</cmdp:Type>
+                    <cmdp:SubType>phonemic</cmdp:SubType>
+                    <cmdp:Format>text/plain</cmdp:Format>
+                    <cmdp:Size>Unspecified</cmdp:Size>
+                    <cmdp:Derivation>Annotation</cmdp:Derivation>
+                    <cmdp:CharacterEncoding/>
+                    <cmdp:ContentEncoding/>
+                    <cmdp:LanguageId>RFC1766:x-sil-dut</cmdp:LanguageId>
+                    <cmdp:Anonymized>false</cmdp:Anonymized>
+                    <cmdp:Validation>
+                        <cmdp:Type>Unspecified</cmdp:Type>
+                        <cmdp:Methodology>Unspecified</cmdp:Methodology>
+                        <cmdp:Level>Unspecified</cmdp:Level>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Validation>
+                    <cmdp:Access>
+                        <cmdp:Availability>GNU General Public License</cmdp:Availability>
+                        <cmdp:Date>2002-11-01</cmdp:Date>
+                        <cmdp:Owner>Dutch Language Union</cmdp:Owner>
+                        <cmdp:Publisher>Chair of Phonetics, Department of Linguistics, Fac. of Humanities, University of Amsterdam</cmdp:Publisher>
+                        <cmdp:Contact>
+                            <cmdp:Name>Rob van Son</cmdp:Name>
+                            <cmdp:Address>Herengracht 338, NL-1016CG Amsterdam, The Netherlands</cmdp:Address>
+                            <cmdp:Email>Rob.van.Son@hum.uva.nl</cmdp:Email>
+                            <cmdp:Organisation>Institute of Phonetic Sciences/ACLC, University of amsterdam</cmdp:Organisation>
+                        </cmdp:Contact>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Access>
+                    <cmdp:descriptions>
+                        <cmdp:Description LanguageId="RFC1766:en-US">Praat label file, aligned on phonemes</cmdp:Description>
+                    </cmdp:descriptions>
+                    <cmdp:Keys/>
+                </cmdp:WrittenResource>
+                <cmdp:WrittenResource cmd:ref="d15964e2128">
+                    <cmdp:ResourceLink>../SLcorpus/Labels/sentences/F20N/translit/F20N1FY2A_translit.txt</cmdp:ResourceLink>
+                    <cmdp:MediaResourceLink>../SLspeech/sentences/fm/F20N/F20N1FY2A_fm.aifc</cmdp:MediaResourceLink>
+                    <cmdp:Date>2002-11-01</cmdp:Date>
+                    <cmdp:Type>Annotation</cmdp:Type>
+                    <cmdp:SubType>orthographic</cmdp:SubType>
+                    <cmdp:Format>text/plain</cmdp:Format>
+                    <cmdp:Size>Unspecified</cmdp:Size>
+                    <cmdp:Derivation>Annotation</cmdp:Derivation>
+                    <cmdp:CharacterEncoding/>
+                    <cmdp:ContentEncoding/>
+                    <cmdp:LanguageId>RFC1766:x-sil-dut</cmdp:LanguageId>
+                    <cmdp:Anonymized>false</cmdp:Anonymized>
+                    <cmdp:Validation>
+                        <cmdp:Type>Unspecified</cmdp:Type>
+                        <cmdp:Methodology>Unspecified</cmdp:Methodology>
+                        <cmdp:Level>Unspecified</cmdp:Level>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Validation>
+                    <cmdp:Access>
+                        <cmdp:Availability>GNU General Public License</cmdp:Availability>
+                        <cmdp:Date>2002-11-01</cmdp:Date>
+                        <cmdp:Owner>Dutch Language Union</cmdp:Owner>
+                        <cmdp:Publisher>Chair of Phonetics, Department of Linguistics, Fac. of Humanities, University of Amsterdam</cmdp:Publisher>
+                        <cmdp:Contact>
+                            <cmdp:Name>Rob van Son</cmdp:Name>
+                            <cmdp:Address>Herengracht 338, NL-1016CG Amsterdam, The Netherlands</cmdp:Address>
+                            <cmdp:Email>Rob.van.Son@hum.uva.nl</cmdp:Email>
+                            <cmdp:Organisation>Institute of Phonetic Sciences/ACLC, University of amsterdam</cmdp:Organisation>
+                        </cmdp:Contact>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Access>
+                    <cmdp:descriptions>
+                        <cmdp:Description LanguageId="RFC1766:en-US">Praat label file, aligned on sentences:
+F20N, 1, F, Y   , 
+bin vak sterk zoo wak plaats kum pak dak kree</cmdp:Description>
+                    </cmdp:descriptions>
+                    <cmdp:Keys/>
+                </cmdp:WrittenResource>
+                <cmdp:WrittenResource cmd:ref="d15964e2219">
+                    <cmdp:ResourceLink>../SLcorpus/Labels/sentences/F20N/phoneme/F20N1FY3A_JP_phoneme.txt</cmdp:ResourceLink>
+                    <cmdp:MediaResourceLink>../SLspeech/sentences/fm/F20N/F20N1FY3A_fm.aifc</cmdp:MediaResourceLink>
+                    <cmdp:Date>2002-11-01</cmdp:Date>
+                    <cmdp:Type>Annotation</cmdp:Type>
+                    <cmdp:SubType>phonemic</cmdp:SubType>
+                    <cmdp:Format>text/plain</cmdp:Format>
+                    <cmdp:Size>Unspecified</cmdp:Size>
+                    <cmdp:Derivation>Annotation</cmdp:Derivation>
+                    <cmdp:CharacterEncoding/>
+                    <cmdp:ContentEncoding/>
+                    <cmdp:LanguageId>RFC1766:x-sil-dut</cmdp:LanguageId>
+                    <cmdp:Anonymized>false</cmdp:Anonymized>
+                    <cmdp:Validation>
+                        <cmdp:Type>Unspecified</cmdp:Type>
+                        <cmdp:Methodology>Unspecified</cmdp:Methodology>
+                        <cmdp:Level>Unspecified</cmdp:Level>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Validation>
+                    <cmdp:Access>
+                        <cmdp:Availability>GNU General Public License</cmdp:Availability>
+                        <cmdp:Date>2002-11-01</cmdp:Date>
+                        <cmdp:Owner>Dutch Language Union</cmdp:Owner>
+                        <cmdp:Publisher>Chair of Phonetics, Department of Linguistics, Fac. of Humanities, University of Amsterdam</cmdp:Publisher>
+                        <cmdp:Contact>
+                            <cmdp:Name>Rob van Son</cmdp:Name>
+                            <cmdp:Address>Herengracht 338, NL-1016CG Amsterdam, The Netherlands</cmdp:Address>
+                            <cmdp:Email>Rob.van.Son@hum.uva.nl</cmdp:Email>
+                            <cmdp:Organisation>Institute of Phonetic Sciences/ACLC, University of amsterdam</cmdp:Organisation>
+                        </cmdp:Contact>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Access>
+                    <cmdp:descriptions>
+                        <cmdp:Description LanguageId="RFC1766:en-US">Praat label file, aligned on phonemes</cmdp:Description>
+                    </cmdp:descriptions>
+                    <cmdp:Keys/>
+                </cmdp:WrittenResource>
+                <cmdp:WrittenResource cmd:ref="d15964e2311">
+                    <cmdp:ResourceLink>../SLcorpus/Labels/sentences/F20N/translit/F20N1FY3A_translit.txt</cmdp:ResourceLink>
+                    <cmdp:MediaResourceLink>../SLspeech/sentences/fm/F20N/F20N1FY3A_fm.aifc</cmdp:MediaResourceLink>
+                    <cmdp:Date>2002-11-01</cmdp:Date>
+                    <cmdp:Type>Annotation</cmdp:Type>
+                    <cmdp:SubType>orthographic</cmdp:SubType>
+                    <cmdp:Format>text/plain</cmdp:Format>
+                    <cmdp:Size>Unspecified</cmdp:Size>
+                    <cmdp:Derivation>Annotation</cmdp:Derivation>
+                    <cmdp:CharacterEncoding/>
+                    <cmdp:ContentEncoding/>
+                    <cmdp:LanguageId>RFC1766:x-sil-dut</cmdp:LanguageId>
+                    <cmdp:Anonymized>false</cmdp:Anonymized>
+                    <cmdp:Validation>
+                        <cmdp:Type>Unspecified</cmdp:Type>
+                        <cmdp:Methodology>Unspecified</cmdp:Methodology>
+                        <cmdp:Level>Unspecified</cmdp:Level>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Validation>
+                    <cmdp:Access>
+                        <cmdp:Availability>GNU General Public License</cmdp:Availability>
+                        <cmdp:Date>2002-11-01</cmdp:Date>
+                        <cmdp:Owner>Dutch Language Union</cmdp:Owner>
+                        <cmdp:Publisher>Chair of Phonetics, Department of Linguistics, Fac. of Humanities, University of Amsterdam</cmdp:Publisher>
+                        <cmdp:Contact>
+                            <cmdp:Name>Rob van Son</cmdp:Name>
+                            <cmdp:Address>Herengracht 338, NL-1016CG Amsterdam, The Netherlands</cmdp:Address>
+                            <cmdp:Email>Rob.van.Son@hum.uva.nl</cmdp:Email>
+                            <cmdp:Organisation>Institute of Phonetic Sciences/ACLC, University of amsterdam</cmdp:Organisation>
+                        </cmdp:Contact>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Access>
+                    <cmdp:descriptions>
+                        <cmdp:Description LanguageId="RFC1766:en-US">Praat label file, aligned on sentences:
+F20N, 1, F, Y   , 
+zee lun neer maal braa zich dak munt stil buh</cmdp:Description>
+                    </cmdp:descriptions>
+                    <cmdp:Keys/>
+                </cmdp:WrittenResource>
+                <cmdp:WrittenResource cmd:ref="d15964e2402">
+                    <cmdp:ResourceLink>../SLcorpus/Labels/sentences/F20N/phoneme/F20N1FY4A_JB_phoneme.txt</cmdp:ResourceLink>
+                    <cmdp:MediaResourceLink>../SLspeech/sentences/fm/F20N/F20N1FY4A_fm.aifc</cmdp:MediaResourceLink>
+                    <cmdp:Date>2002-11-01</cmdp:Date>
+                    <cmdp:Type>Annotation</cmdp:Type>
+                    <cmdp:SubType>phonemic</cmdp:SubType>
+                    <cmdp:Format>text/plain</cmdp:Format>
+                    <cmdp:Size>Unspecified</cmdp:Size>
+                    <cmdp:Derivation>Annotation</cmdp:Derivation>
+                    <cmdp:CharacterEncoding/>
+                    <cmdp:ContentEncoding/>
+                    <cmdp:LanguageId>RFC1766:x-sil-dut</cmdp:LanguageId>
+                    <cmdp:Anonymized>false</cmdp:Anonymized>
+                    <cmdp:Validation>
+                        <cmdp:Type>Unspecified</cmdp:Type>
+                        <cmdp:Methodology>Unspecified</cmdp:Methodology>
+                        <cmdp:Level>Unspecified</cmdp:Level>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Validation>
+                    <cmdp:Access>
+                        <cmdp:Availability>GNU General Public License</cmdp:Availability>
+                        <cmdp:Date>2002-11-01</cmdp:Date>
+                        <cmdp:Owner>Dutch Language Union</cmdp:Owner>
+                        <cmdp:Publisher>Chair of Phonetics, Department of Linguistics, Fac. of Humanities, University of Amsterdam</cmdp:Publisher>
+                        <cmdp:Contact>
+                            <cmdp:Name>Rob van Son</cmdp:Name>
+                            <cmdp:Address>Herengracht 338, NL-1016CG Amsterdam, The Netherlands</cmdp:Address>
+                            <cmdp:Email>Rob.van.Son@hum.uva.nl</cmdp:Email>
+                            <cmdp:Organisation>Institute of Phonetic Sciences/ACLC, University of amsterdam</cmdp:Organisation>
+                        </cmdp:Contact>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Access>
+                    <cmdp:descriptions>
+                        <cmdp:Description LanguageId="RFC1766:en-US">Praat label file, aligned on phonemes</cmdp:Description>
+                    </cmdp:descriptions>
+                    <cmdp:Keys/>
+                </cmdp:WrittenResource>
+                <cmdp:WrittenResource cmd:ref="d15964e2493">
+                    <cmdp:ResourceLink>../SLcorpus/Labels/sentences/F20N/translit/F20N1FY4A_translit.txt</cmdp:ResourceLink>
+                    <cmdp:MediaResourceLink>../SLspeech/sentences/fm/F20N/F20N1FY4A_fm.aifc</cmdp:MediaResourceLink>
+                    <cmdp:Date>2002-11-01</cmdp:Date>
+                    <cmdp:Type>Annotation</cmdp:Type>
+                    <cmdp:SubType>orthographic</cmdp:SubType>
+                    <cmdp:Format>text/plain</cmdp:Format>
+                    <cmdp:Size>Unspecified</cmdp:Size>
+                    <cmdp:Derivation>Annotation</cmdp:Derivation>
+                    <cmdp:CharacterEncoding/>
+                    <cmdp:ContentEncoding/>
+                    <cmdp:LanguageId>RFC1766:x-sil-dut</cmdp:LanguageId>
+                    <cmdp:Anonymized>false</cmdp:Anonymized>
+                    <cmdp:Validation>
+                        <cmdp:Type>Unspecified</cmdp:Type>
+                        <cmdp:Methodology>Unspecified</cmdp:Methodology>
+                        <cmdp:Level>Unspecified</cmdp:Level>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Validation>
+                    <cmdp:Access>
+                        <cmdp:Availability>GNU General Public License</cmdp:Availability>
+                        <cmdp:Date>2002-11-01</cmdp:Date>
+                        <cmdp:Owner>Dutch Language Union</cmdp:Owner>
+                        <cmdp:Publisher>Chair of Phonetics, Department of Linguistics, Fac. of Humanities, University of Amsterdam</cmdp:Publisher>
+                        <cmdp:Contact>
+                            <cmdp:Name>Rob van Son</cmdp:Name>
+                            <cmdp:Address>Herengracht 338, NL-1016CG Amsterdam, The Netherlands</cmdp:Address>
+                            <cmdp:Email>Rob.van.Son@hum.uva.nl</cmdp:Email>
+                            <cmdp:Organisation>Institute of Phonetic Sciences/ACLC, University of amsterdam</cmdp:Organisation>
+                        </cmdp:Contact>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Access>
+                    <cmdp:descriptions>
+                        <cmdp:Description LanguageId="RFC1766:en-US">Praat label file, aligned on sentences:
+F20N, 1, F, Y   , 
+trek nun bloed tuu attah twis rug tak rop kas</cmdp:Description>
+                    </cmdp:descriptions>
+                    <cmdp:Keys/>
+                </cmdp:WrittenResource>
+                <cmdp:WrittenResource cmd:ref="d15964e2584">
+                    <cmdp:ResourceLink>../SLcorpus/Labels/sentences/F20N/phoneme/F20N1FY5A_NR_phoneme.txt</cmdp:ResourceLink>
+                    <cmdp:MediaResourceLink>../SLspeech/sentences/fm/F20N/F20N1FY5A_fm.aifc</cmdp:MediaResourceLink>
+                    <cmdp:Date>2002-11-01</cmdp:Date>
+                    <cmdp:Type>Annotation</cmdp:Type>
+                    <cmdp:SubType>phonemic</cmdp:SubType>
+                    <cmdp:Format>text/plain</cmdp:Format>
+                    <cmdp:Size>Unspecified</cmdp:Size>
+                    <cmdp:Derivation>Annotation</cmdp:Derivation>
+                    <cmdp:CharacterEncoding/>
+                    <cmdp:ContentEncoding/>
+                    <cmdp:LanguageId>RFC1766:x-sil-dut</cmdp:LanguageId>
+                    <cmdp:Anonymized>false</cmdp:Anonymized>
+                    <cmdp:Validation>
+                        <cmdp:Type>Unspecified</cmdp:Type>
+                        <cmdp:Methodology>Unspecified</cmdp:Methodology>
+                        <cmdp:Level>Unspecified</cmdp:Level>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Validation>
+                    <cmdp:Access>
+                        <cmdp:Availability>GNU General Public License</cmdp:Availability>
+                        <cmdp:Date>2002-11-01</cmdp:Date>
+                        <cmdp:Owner>Dutch Language Union</cmdp:Owner>
+                        <cmdp:Publisher>Chair of Phonetics, Department of Linguistics, Fac. of Humanities, University of Amsterdam</cmdp:Publisher>
+                        <cmdp:Contact>
+                            <cmdp:Name>Rob van Son</cmdp:Name>
+                            <cmdp:Address>Herengracht 338, NL-1016CG Amsterdam, The Netherlands</cmdp:Address>
+                            <cmdp:Email>Rob.van.Son@hum.uva.nl</cmdp:Email>
+                            <cmdp:Organisation>Institute of Phonetic Sciences/ACLC, University of amsterdam</cmdp:Organisation>
+                        </cmdp:Contact>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Access>
+                    <cmdp:descriptions>
+                        <cmdp:Description LanguageId="RFC1766:en-US">Praat label file, aligned on phonemes</cmdp:Description>
+                    </cmdp:descriptions>
+                    <cmdp:Keys/>
+                </cmdp:WrittenResource>
+                <cmdp:WrittenResource cmd:ref="d15964e2675">
+                    <cmdp:ResourceLink>../SLcorpus/Labels/sentences/F20N/translit/F20N1FY5A_translit.txt</cmdp:ResourceLink>
+                    <cmdp:MediaResourceLink>../SLspeech/sentences/fm/F20N/F20N1FY5A_fm.aifc</cmdp:MediaResourceLink>
+                    <cmdp:Date>2002-11-01</cmdp:Date>
+                    <cmdp:Type>Annotation</cmdp:Type>
+                    <cmdp:SubType>orthographic</cmdp:SubType>
+                    <cmdp:Format>text/plain</cmdp:Format>
+                    <cmdp:Size>Unspecified</cmdp:Size>
+                    <cmdp:Derivation>Annotation</cmdp:Derivation>
+                    <cmdp:CharacterEncoding/>
+                    <cmdp:ContentEncoding/>
+                    <cmdp:LanguageId>RFC1766:x-sil-dut</cmdp:LanguageId>
+                    <cmdp:Anonymized>false</cmdp:Anonymized>
+                    <cmdp:Validation>
+                        <cmdp:Type>Unspecified</cmdp:Type>
+                        <cmdp:Methodology>Unspecified</cmdp:Methodology>
+                        <cmdp:Level>Unspecified</cmdp:Level>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Validation>
+                    <cmdp:Access>
+                        <cmdp:Availability>GNU General Public License</cmdp:Availability>
+                        <cmdp:Date>2002-11-01</cmdp:Date>
+                        <cmdp:Owner>Dutch Language Union</cmdp:Owner>
+                        <cmdp:Publisher>Chair of Phonetics, Department of Linguistics, Fac. of Humanities, University of Amsterdam</cmdp:Publisher>
+                        <cmdp:Contact>
+                            <cmdp:Name>Rob van Son</cmdp:Name>
+                            <cmdp:Address>Herengracht 338, NL-1016CG Amsterdam, The Netherlands</cmdp:Address>
+                            <cmdp:Email>Rob.van.Son@hum.uva.nl</cmdp:Email>
+                            <cmdp:Organisation>Institute of Phonetic Sciences/ACLC, University of amsterdam</cmdp:Organisation>
+                        </cmdp:Contact>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Access>
+                    <cmdp:descriptions>
+                        <cmdp:Description LanguageId="RFC1766:en-US">Praat label file, aligned on sentences:
+F20N, 1, F, Y   , 
+dak ree kwaa fluit doods jus addah vur voo guns</cmdp:Description>
+                    </cmdp:descriptions>
+                    <cmdp:Keys/>
+                </cmdp:WrittenResource>
+                <cmdp:WrittenResource cmd:ref="d15964e2766">
+                    <cmdp:ResourceLink>../SLcorpus/Labels/sentences/F20N/phoneme/F20N1FY6A_NR_phoneme.txt</cmdp:ResourceLink>
+                    <cmdp:MediaResourceLink>../SLspeech/sentences/fm/F20N/F20N1FY6A_fm.aifc</cmdp:MediaResourceLink>
+                    <cmdp:Date>2002-11-01</cmdp:Date>
+                    <cmdp:Type>Annotation</cmdp:Type>
+                    <cmdp:SubType>phonemic</cmdp:SubType>
+                    <cmdp:Format>text/plain</cmdp:Format>
+                    <cmdp:Size>Unspecified</cmdp:Size>
+                    <cmdp:Derivation>Annotation</cmdp:Derivation>
+                    <cmdp:CharacterEncoding/>
+                    <cmdp:ContentEncoding/>
+                    <cmdp:LanguageId>RFC1766:x-sil-dut</cmdp:LanguageId>
+                    <cmdp:Anonymized>false</cmdp:Anonymized>
+                    <cmdp:Validation>
+                        <cmdp:Type>Unspecified</cmdp:Type>
+                        <cmdp:Methodology>Unspecified</cmdp:Methodology>
+                        <cmdp:Level>Unspecified</cmdp:Level>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Validation>
+                    <cmdp:Access>
+                        <cmdp:Availability>GNU General Public License</cmdp:Availability>
+                        <cmdp:Date>2002-11-01</cmdp:Date>
+                        <cmdp:Owner>Dutch Language Union</cmdp:Owner>
+                        <cmdp:Publisher>Chair of Phonetics, Department of Linguistics, Fac. of Humanities, University of Amsterdam</cmdp:Publisher>
+                        <cmdp:Contact>
+                            <cmdp:Name>Rob van Son</cmdp:Name>
+                            <cmdp:Address>Herengracht 338, NL-1016CG Amsterdam, The Netherlands</cmdp:Address>
+                            <cmdp:Email>Rob.van.Son@hum.uva.nl</cmdp:Email>
+                            <cmdp:Organisation>Institute of Phonetic Sciences/ACLC, University of amsterdam</cmdp:Organisation>
+                        </cmdp:Contact>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Access>
+                    <cmdp:descriptions>
+                        <cmdp:Description LanguageId="RFC1766:en-US">Praat label file, aligned on phonemes</cmdp:Description>
+                    </cmdp:descriptions>
+                    <cmdp:Keys/>
+                </cmdp:WrittenResource>
+                <cmdp:WrittenResource cmd:ref="d15964e2858">
+                    <cmdp:ResourceLink>../SLcorpus/Labels/sentences/F20N/translit/F20N1FY6A_translit.txt</cmdp:ResourceLink>
+                    <cmdp:MediaResourceLink>../SLspeech/sentences/fm/F20N/F20N1FY6A_fm.aifc</cmdp:MediaResourceLink>
+                    <cmdp:Date>2002-11-01</cmdp:Date>
+                    <cmdp:Type>Annotation</cmdp:Type>
+                    <cmdp:SubType>orthographic</cmdp:SubType>
+                    <cmdp:Format>text/plain</cmdp:Format>
+                    <cmdp:Size>Unspecified</cmdp:Size>
+                    <cmdp:Derivation>Annotation</cmdp:Derivation>
+                    <cmdp:CharacterEncoding/>
+                    <cmdp:ContentEncoding/>
+                    <cmdp:LanguageId>RFC1766:x-sil-dut</cmdp:LanguageId>
+                    <cmdp:Anonymized>false</cmdp:Anonymized>
+                    <cmdp:Validation>
+                        <cmdp:Type>Unspecified</cmdp:Type>
+                        <cmdp:Methodology>Unspecified</cmdp:Methodology>
+                        <cmdp:Level>Unspecified</cmdp:Level>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Validation>
+                    <cmdp:Access>
+                        <cmdp:Availability>GNU General Public License</cmdp:Availability>
+                        <cmdp:Date>2002-11-01</cmdp:Date>
+                        <cmdp:Owner>Dutch Language Union</cmdp:Owner>
+                        <cmdp:Publisher>Chair of Phonetics, Department of Linguistics, Fac. of Humanities, University of Amsterdam</cmdp:Publisher>
+                        <cmdp:Contact>
+                            <cmdp:Name>Rob van Son</cmdp:Name>
+                            <cmdp:Address>Herengracht 338, NL-1016CG Amsterdam, The Netherlands</cmdp:Address>
+                            <cmdp:Email>Rob.van.Son@hum.uva.nl</cmdp:Email>
+                            <cmdp:Organisation>Institute of Phonetic Sciences/ACLC, University of amsterdam</cmdp:Organisation>
+                        </cmdp:Contact>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Access>
+                    <cmdp:descriptions>
+                        <cmdp:Description LanguageId="RFC1766:en-US">Praat label file, aligned on sentences:
+F20N, 1, F, Y   , 
+guh kun luk pul dig sun rekt tun hie too</cmdp:Description>
+                    </cmdp:descriptions>
+                    <cmdp:Keys/>
+                </cmdp:WrittenResource>
+                <cmdp:WrittenResource cmd:ref="d15964e2949">
+                    <cmdp:ResourceLink>../SLcorpus/Labels/sentences/F20N/phoneme/F20N1FY7A_NR_phoneme.txt</cmdp:ResourceLink>
+                    <cmdp:MediaResourceLink>../SLspeech/sentences/fm/F20N/F20N1FY7A_fm.aifc</cmdp:MediaResourceLink>
+                    <cmdp:Date>2002-11-01</cmdp:Date>
+                    <cmdp:Type>Annotation</cmdp:Type>
+                    <cmdp:SubType>phonemic</cmdp:SubType>
+                    <cmdp:Format>text/plain</cmdp:Format>
+                    <cmdp:Size>Unspecified</cmdp:Size>
+                    <cmdp:Derivation>Annotation</cmdp:Derivation>
+                    <cmdp:CharacterEncoding/>
+                    <cmdp:ContentEncoding/>
+                    <cmdp:LanguageId>RFC1766:x-sil-dut</cmdp:LanguageId>
+                    <cmdp:Anonymized>false</cmdp:Anonymized>
+                    <cmdp:Validation>
+                        <cmdp:Type>Unspecified</cmdp:Type>
+                        <cmdp:Methodology>Unspecified</cmdp:Methodology>
+                        <cmdp:Level>Unspecified</cmdp:Level>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Validation>
+                    <cmdp:Access>
+                        <cmdp:Availability>GNU General Public License</cmdp:Availability>
+                        <cmdp:Date>2002-11-01</cmdp:Date>
+                        <cmdp:Owner>Dutch Language Union</cmdp:Owner>
+                        <cmdp:Publisher>Chair of Phonetics, Department of Linguistics, Fac. of Humanities, University of Amsterdam</cmdp:Publisher>
+                        <cmdp:Contact>
+                            <cmdp:Name>Rob van Son</cmdp:Name>
+                            <cmdp:Address>Herengracht 338, NL-1016CG Amsterdam, The Netherlands</cmdp:Address>
+                            <cmdp:Email>Rob.van.Son@hum.uva.nl</cmdp:Email>
+                            <cmdp:Organisation>Institute of Phonetic Sciences/ACLC, University of amsterdam</cmdp:Organisation>
+                        </cmdp:Contact>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Access>
+                    <cmdp:descriptions>
+                        <cmdp:Description LanguageId="RFC1766:en-US">Praat label file, aligned on phonemes</cmdp:Description>
+                    </cmdp:descriptions>
+                    <cmdp:Keys/>
+                </cmdp:WrittenResource>
+                <cmdp:WrittenResource cmd:ref="d15964e3040">
+                    <cmdp:ResourceLink>../SLcorpus/Labels/sentences/F20N/translit/F20N1FY7A_translit.txt</cmdp:ResourceLink>
+                    <cmdp:MediaResourceLink>../SLspeech/sentences/fm/F20N/F20N1FY7A_fm.aifc</cmdp:MediaResourceLink>
+                    <cmdp:Date>2002-11-01</cmdp:Date>
+                    <cmdp:Type>Annotation</cmdp:Type>
+                    <cmdp:SubType>orthographic</cmdp:SubType>
+                    <cmdp:Format>text/plain</cmdp:Format>
+                    <cmdp:Size>Unspecified</cmdp:Size>
+                    <cmdp:Derivation>Annotation</cmdp:Derivation>
+                    <cmdp:CharacterEncoding/>
+                    <cmdp:ContentEncoding/>
+                    <cmdp:LanguageId>RFC1766:x-sil-dut</cmdp:LanguageId>
+                    <cmdp:Anonymized>false</cmdp:Anonymized>
+                    <cmdp:Validation>
+                        <cmdp:Type>Unspecified</cmdp:Type>
+                        <cmdp:Methodology>Unspecified</cmdp:Methodology>
+                        <cmdp:Level>Unspecified</cmdp:Level>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Validation>
+                    <cmdp:Access>
+                        <cmdp:Availability>GNU General Public License</cmdp:Availability>
+                        <cmdp:Date>2002-11-01</cmdp:Date>
+                        <cmdp:Owner>Dutch Language Union</cmdp:Owner>
+                        <cmdp:Publisher>Chair of Phonetics, Department of Linguistics, Fac. of Humanities, University of Amsterdam</cmdp:Publisher>
+                        <cmdp:Contact>
+                            <cmdp:Name>Rob van Son</cmdp:Name>
+                            <cmdp:Address>Herengracht 338, NL-1016CG Amsterdam, The Netherlands</cmdp:Address>
+                            <cmdp:Email>Rob.van.Son@hum.uva.nl</cmdp:Email>
+                            <cmdp:Organisation>Institute of Phonetic Sciences/ACLC, University of amsterdam</cmdp:Organisation>
+                        </cmdp:Contact>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Access>
+                    <cmdp:descriptions>
+                        <cmdp:Description LanguageId="RFC1766:en-US">Praat label file, aligned on sentences:
+F20N, 1, F, Y   , 
+staan kuh dong gul on zou smeek lost kooj stuh</cmdp:Description>
+                    </cmdp:descriptions>
+                    <cmdp:Keys/>
+                </cmdp:WrittenResource>
+                <cmdp:WrittenResource cmd:ref="d15964e3131">
+                    <cmdp:ResourceLink>../SLcorpus/Labels/sentences/F20N/phoneme/F20N1FY8A_JP_phoneme.txt</cmdp:ResourceLink>
+                    <cmdp:MediaResourceLink>../SLspeech/sentences/fm/F20N/F20N1FY8A_fm.aifc</cmdp:MediaResourceLink>
+                    <cmdp:Date>2002-11-01</cmdp:Date>
+                    <cmdp:Type>Annotation</cmdp:Type>
+                    <cmdp:SubType>phonemic</cmdp:SubType>
+                    <cmdp:Format>text/plain</cmdp:Format>
+                    <cmdp:Size>Unspecified</cmdp:Size>
+                    <cmdp:Derivation>Annotation</cmdp:Derivation>
+                    <cmdp:CharacterEncoding/>
+                    <cmdp:ContentEncoding/>
+                    <cmdp:LanguageId>RFC1766:x-sil-dut</cmdp:LanguageId>
+                    <cmdp:Anonymized>false</cmdp:Anonymized>
+                    <cmdp:Validation>
+                        <cmdp:Type>Unspecified</cmdp:Type>
+                        <cmdp:Methodology>Unspecified</cmdp:Methodology>
+                        <cmdp:Level>Unspecified</cmdp:Level>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Validation>
+                    <cmdp:Access>
+                        <cmdp:Availability>GNU General Public License</cmdp:Availability>
+                        <cmdp:Date>2002-11-01</cmdp:Date>
+                        <cmdp:Owner>Dutch Language Union</cmdp:Owner>
+                        <cmdp:Publisher>Chair of Phonetics, Department of Linguistics, Fac. of Humanities, University of Amsterdam</cmdp:Publisher>
+                        <cmdp:Contact>
+                            <cmdp:Name>Rob van Son</cmdp:Name>
+                            <cmdp:Address>Herengracht 338, NL-1016CG Amsterdam, The Netherlands</cmdp:Address>
+                            <cmdp:Email>Rob.van.Son@hum.uva.nl</cmdp:Email>
+                            <cmdp:Organisation>Institute of Phonetic Sciences/ACLC, University of amsterdam</cmdp:Organisation>
+                        </cmdp:Contact>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Access>
+                    <cmdp:descriptions>
+                        <cmdp:Description LanguageId="RFC1766:en-US">Praat label file, aligned on phonemes</cmdp:Description>
+                    </cmdp:descriptions>
+                    <cmdp:Keys/>
+                </cmdp:WrittenResource>
+                <cmdp:WrittenResource cmd:ref="d15964e3222">
+                    <cmdp:ResourceLink>../SLcorpus/Labels/sentences/F20N/translit/F20N1FY8A_translit.txt</cmdp:ResourceLink>
+                    <cmdp:MediaResourceLink>../SLspeech/sentences/fm/F20N/F20N1FY8A_fm.aifc</cmdp:MediaResourceLink>
+                    <cmdp:Date>2002-11-01</cmdp:Date>
+                    <cmdp:Type>Annotation</cmdp:Type>
+                    <cmdp:SubType>orthographic</cmdp:SubType>
+                    <cmdp:Format>text/plain</cmdp:Format>
+                    <cmdp:Size>Unspecified</cmdp:Size>
+                    <cmdp:Derivation>Annotation</cmdp:Derivation>
+                    <cmdp:CharacterEncoding/>
+                    <cmdp:ContentEncoding/>
+                    <cmdp:LanguageId>RFC1766:x-sil-dut</cmdp:LanguageId>
+                    <cmdp:Anonymized>false</cmdp:Anonymized>
+                    <cmdp:Validation>
+                        <cmdp:Type>Unspecified</cmdp:Type>
+                        <cmdp:Methodology>Unspecified</cmdp:Methodology>
+                        <cmdp:Level>Unspecified</cmdp:Level>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Validation>
+                    <cmdp:Access>
+                        <cmdp:Availability>GNU General Public License</cmdp:Availability>
+                        <cmdp:Date>2002-11-01</cmdp:Date>
+                        <cmdp:Owner>Dutch Language Union</cmdp:Owner>
+                        <cmdp:Publisher>Chair of Phonetics, Department of Linguistics, Fac. of Humanities, University of Amsterdam</cmdp:Publisher>
+                        <cmdp:Contact>
+                            <cmdp:Name>Rob van Son</cmdp:Name>
+                            <cmdp:Address>Herengracht 338, NL-1016CG Amsterdam, The Netherlands</cmdp:Address>
+                            <cmdp:Email>Rob.van.Son@hum.uva.nl</cmdp:Email>
+                            <cmdp:Organisation>Institute of Phonetic Sciences/ACLC, University of amsterdam</cmdp:Organisation>
+                        </cmdp:Contact>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Access>
+                    <cmdp:descriptions>
+                        <cmdp:Description LanguageId="RFC1766:en-US">Praat label file, aligned on sentences:
+F20N, 1, F, Y   , 
+heen roo meis daar run oo boom gun vrijd naa</cmdp:Description>
+                    </cmdp:descriptions>
+                    <cmdp:Keys/>
+                </cmdp:WrittenResource>
+                <cmdp:WrittenResource cmd:ref="d15964e3313">
+                    <cmdp:ResourceLink>../SLcorpus/Labels/sentences/F20N/phoneme/F20N1FY9A_JB_phoneme.txt</cmdp:ResourceLink>
+                    <cmdp:MediaResourceLink>../SLspeech/sentences/fm/F20N/F20N1FY9A_fm.aifc</cmdp:MediaResourceLink>
+                    <cmdp:Date>2002-11-01</cmdp:Date>
+                    <cmdp:Type>Annotation</cmdp:Type>
+                    <cmdp:SubType>phonemic</cmdp:SubType>
+                    <cmdp:Format>text/plain</cmdp:Format>
+                    <cmdp:Size>Unspecified</cmdp:Size>
+                    <cmdp:Derivation>Annotation</cmdp:Derivation>
+                    <cmdp:CharacterEncoding/>
+                    <cmdp:ContentEncoding/>
+                    <cmdp:LanguageId>RFC1766:x-sil-dut</cmdp:LanguageId>
+                    <cmdp:Anonymized>false</cmdp:Anonymized>
+                    <cmdp:Validation>
+                        <cmdp:Type>Unspecified</cmdp:Type>
+                        <cmdp:Methodology>Unspecified</cmdp:Methodology>
+                        <cmdp:Level>Unspecified</cmdp:Level>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Validation>
+                    <cmdp:Access>
+                        <cmdp:Availability>GNU General Public License</cmdp:Availability>
+                        <cmdp:Date>2002-11-01</cmdp:Date>
+                        <cmdp:Owner>Dutch Language Union</cmdp:Owner>
+                        <cmdp:Publisher>Chair of Phonetics, Department of Linguistics, Fac. of Humanities, University of Amsterdam</cmdp:Publisher>
+                        <cmdp:Contact>
+                            <cmdp:Name>Rob van Son</cmdp:Name>
+                            <cmdp:Address>Herengracht 338, NL-1016CG Amsterdam, The Netherlands</cmdp:Address>
+                            <cmdp:Email>Rob.van.Son@hum.uva.nl</cmdp:Email>
+                            <cmdp:Organisation>Institute of Phonetic Sciences/ACLC, University of amsterdam</cmdp:Organisation>
+                        </cmdp:Contact>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Access>
+                    <cmdp:descriptions>
+                        <cmdp:Description LanguageId="RFC1766:en-US">Praat label file, aligned on phonemes</cmdp:Description>
+                    </cmdp:descriptions>
+                    <cmdp:Keys/>
+                </cmdp:WrittenResource>
+                <cmdp:WrittenResource cmd:ref="d15964e3405">
+                    <cmdp:ResourceLink>../SLcorpus/Labels/sentences/F20N/translit/F20N1FY9A_translit.txt</cmdp:ResourceLink>
+                    <cmdp:MediaResourceLink>../SLspeech/sentences/fm/F20N/F20N1FY9A_fm.aifc</cmdp:MediaResourceLink>
+                    <cmdp:Date>2002-11-01</cmdp:Date>
+                    <cmdp:Type>Annotation</cmdp:Type>
+                    <cmdp:SubType>orthographic</cmdp:SubType>
+                    <cmdp:Format>text/plain</cmdp:Format>
+                    <cmdp:Size>Unspecified</cmdp:Size>
+                    <cmdp:Derivation>Annotation</cmdp:Derivation>
+                    <cmdp:CharacterEncoding/>
+                    <cmdp:ContentEncoding/>
+                    <cmdp:LanguageId>RFC1766:x-sil-dut</cmdp:LanguageId>
+                    <cmdp:Anonymized>false</cmdp:Anonymized>
+                    <cmdp:Validation>
+                        <cmdp:Type>Unspecified</cmdp:Type>
+                        <cmdp:Methodology>Unspecified</cmdp:Methodology>
+                        <cmdp:Level>Unspecified</cmdp:Level>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Validation>
+                    <cmdp:Access>
+                        <cmdp:Availability>GNU General Public License</cmdp:Availability>
+                        <cmdp:Date>2002-11-01</cmdp:Date>
+                        <cmdp:Owner>Dutch Language Union</cmdp:Owner>
+                        <cmdp:Publisher>Chair of Phonetics, Department of Linguistics, Fac. of Humanities, University of Amsterdam</cmdp:Publisher>
+                        <cmdp:Contact>
+                            <cmdp:Name>Rob van Son</cmdp:Name>
+                            <cmdp:Address>Herengracht 338, NL-1016CG Amsterdam, The Netherlands</cmdp:Address>
+                            <cmdp:Email>Rob.van.Son@hum.uva.nl</cmdp:Email>
+                            <cmdp:Organisation>Institute of Phonetic Sciences/ACLC, University of amsterdam</cmdp:Organisation>
+                        </cmdp:Contact>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Access>
+                    <cmdp:descriptions>
+                        <cmdp:Description LanguageId="RFC1766:en-US">Praat label file, aligned on sentences:
+F20N, 1, F, Y   , 
+tus bang stam wind gaa vlak stie ring hee zijn</cmdp:Description>
+                    </cmdp:descriptions>
+                    <cmdp:Keys/>
+                </cmdp:WrittenResource>
+                <cmdp:Source>
+                    <cmdp:Id>F20N1FY</cmdp:Id>
+                    <cmdp:Format>CDROM</cmdp:Format>
+                    <cmdp:Quality>5</cmdp:Quality>
+                    <cmdp:TimePosition>
+                        <cmdp:Start>Unspecified</cmdp:Start>
+                        <cmdp:End>Unspecified</cmdp:End>
+                    </cmdp:TimePosition>
+                    <cmdp:Access>
+                        <cmdp:Availability>GNU General Public License</cmdp:Availability>
+                        <cmdp:Date>2002-11-01</cmdp:Date>
+                        <cmdp:Owner>Dutch Language Union</cmdp:Owner>
+                        <cmdp:Publisher>Chair of Phonetics, Department of Linguistics, Fac. of Humanities, University of Amsterdam</cmdp:Publisher>
+                        <cmdp:Contact>
+                            <cmdp:Name>Rob van Son</cmdp:Name>
+                            <cmdp:Address>Herengracht 338, NL-1016CG Amsterdam, The Netherlands</cmdp:Address>
+                            <cmdp:Email>Rob.van.Son@hum.uva.nl</cmdp:Email>
+                            <cmdp:Organisation>Institute of Phonetic Sciences/ACLC, University of amsterdam</cmdp:Organisation>
+                        </cmdp:Contact>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Access>
+                    <cmdp:descriptions>
+                        <cmdp:Description LanguageId=""/>
+                    </cmdp:descriptions>
+                    <cmdp:Keys/>
+                </cmdp:Source>
+                <cmdp:Anonyms>
+                    <cmdp:ResourceLink/>
+                    <cmdp:Access>
+                        <cmdp:Availability>GNU General Public License</cmdp:Availability>
+                        <cmdp:Date>2002-11-01</cmdp:Date>
+                        <cmdp:Owner>Dutch Language Union</cmdp:Owner>
+                        <cmdp:Publisher>Chair of Phonetics, Department of Linguistics, Fac. of Humanities, University of Amsterdam</cmdp:Publisher>
+                        <cmdp:Contact>
+                            <cmdp:Name>Rob van Son</cmdp:Name>
+                            <cmdp:Address>Herengracht 338, NL-1016CG Amsterdam, The Netherlands</cmdp:Address>
+                            <cmdp:Email>Rob.van.Son@hum.uva.nl</cmdp:Email>
+                            <cmdp:Organisation>Institute of Phonetic Sciences/ACLC, University of amsterdam</cmdp:Organisation>
+                        </cmdp:Contact>
+                        <cmdp:descriptions>
+                            <cmdp:Description LanguageId=""/>
+                        </cmdp:descriptions>
+                    </cmdp:Access>
+                </cmdp:Anonyms>
+            </cmdp:Resources>
+            <cmdp:References>
+                <cmdp:descriptions>
+                    <cmdp:Description LanguageId=""/>
+                </cmdp:descriptions>
+            </cmdp:References>
+        </cmdp:Session>
+    </cmd:Components>
+</cmd:CMD>
